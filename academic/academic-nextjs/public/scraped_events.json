@@ -1,35 +1,35 @@
 {
-  "scraped_at": "2026-11-22T08:56:22.708441",
-  "total_events": 271,
+  "scraped_at": "2026-11-29T09:33:00.667796",
+  "total_events": 275,
   "event_sources": {
     "columbia_classics_events_debug": 13,
-    "nyu_engineering_events_debug": 15,
+    "nyu_engineering_events_debug": 18,
     "nyu_steinhardt_events_debug": 0,
     "luma_events_debug": 71,
     "jtsa_events_debug": 9,
-    "nyas_events_debug": 19,
+    "nyas_events_debug": 20,
     "nyu_medicine_events_debug": 2,
     "miller_events_debug": 27,
-    "nyu_physics_events_debug": 18,
+    "nyu_physics_events_debug": 17,
     "fordham_events_debug": 3,
     "nypl_events_debug": 0,
     "juilliard_events_debug": 0,
-    "nyu_api_events_debug": 23,
+    "nyu_api_events_debug": 21,
     "nyu_steinhardt_music_events_debug": 0,
-    "nyu_education_events_debug": 5,
-    "pratt_events_debug": 13,
+    "nyu_education_events_debug": 4,
+    "pratt_events_debug": 12,
     "nyu_neuroscience_events_debug": 0,
     "isaw_events_debug": 3,
-    "columbia_events_debug": 67,
-    "cornell_tech_events_debug": 1,
+    "columbia_events_debug": 70,
+    "cornell_tech_events_debug": 3,
     "cooper_union_events_debug": 2
   },
   "events": [
     {
-      "id": "evt_columbia_classics_99ae420ff5",
-      "name": "Classics Department Lecture Series: Umberto Verdura (Columbia University)",
-      "description": "Tuesday, December 1, 2026\n\n\n\n4:10 PM\n\n5:10 PM\n\n\n16:10\n\n17:10\n\n\n\n                \n                  Department of Classics at Columbia University in the City of New York\n                \n                (map)\n\n\nGoogle Calendar\n\nICS\n\nView Event →",
-      "start_date": "2026-12-01T16:10:00-05:00",
+      "id": "evt_columbia_classics_6f262c48f4",
+      "name": "André Rehbinder’s talk on \"Physical and Rhetorical Exercise in the Prologue of the Phaedrus\"",
+      "description": "Friday, December 4, 2026\n\n\n\n4:10 PM\n\n5:30 PM\n\n\n16:10\n\n17:30\n\n\n\n                \n                  Department of Classics at Columbia University in the City of New York\n                \n                (map)\n\n\nGoogle Calendar\n\nICS\n\nAbstract:  The prologue of the Phaedrus intertwines three distinct discussions: the proper way toexercise the body, the right method for reciting Lysias’ speech, and the just relationship tomyths. These discussions are closely mirrored by the physical journey of the two characters,who walk from the center of Athens to a beautiful countryside setting outside the city walls. Iwill argue that Plato unifies these three thematic strands through the central notion ofexercise—μελέτη.On one hand, the medical theories of Acumenus and Herodicus, and on the other, the rhetoricof Lysias, both prescribe forms of exercise that Plato ultimately rejects. The long walkschampioned by the former and the repetitive recitations demanded by the latter entirelyconsume their practitioners’ time. Consequently, this prevents them from dedicatingthemselves to truly essential pursuits, such as the self-knowledge demanded by the Delphicmaxim.Plato illustrates the rejection of these exercises by having Phaedrus adopt the technical jargonof physicians and rhetoricians, which Socrates then subtly mocks in his responses.Furthermore, the physical postures of the characters—first walking through the countryside,then lying down in the grass—echo this double condemnation of the unsound sophisticationfound in both Herodicus’ medicine and Lysias’ rhetoric. Ultimately, these two flawedpractices serve as the negative counterparts to the genuine Hippocratic medicine and Pericleanrhetoric praised at the end of the dialogue.\n\nView Event →",
+      "start_date": "2026-12-04T16:10:00-05:00",
       "end_date": "",
       "source": "columbia",
       "source_group": "columbia_classics",
@@ -43,10 +43,10 @@
       }
     },
     {
-      "id": "evt_columbia_classics_6f262c48f4",
-      "name": "André Rehbinder’s talk on \"Physical and Rhetorical Exercise in the Prologue of the Phaedrus\"",
-      "description": "Friday, December 4, 2026\n\n\n\n4:10 PM\n\n5:30 PM\n\n\n16:10\n\n17:30\n\n\n\n                \n                  Department of Classics at Columbia University in the City of New York\n                \n                (map)\n\n\nGoogle Calendar\n\nICS\n\nAbstract:  The prologue of the Phaedrus intertwines three distinct discussions: the proper way toexercise the body, the right method for reciting Lysias’ speech, and the just relationship tomyths. These discussions are closely mirrored by the physical journey of the two characters,who walk from the center of Athens to a beautiful countryside setting outside the city walls. Iwill argue that Plato unifies these three thematic strands through the central notion ofexercise—μελέτη.On one hand, the medical theories of Acumenus and Herodicus, and on the other, the rhetoricof Lysias, both prescribe forms of exercise that Plato ultimately rejects. The long walkschampioned by the former and the repetitive recitations demanded by the latter entirelyconsume their practitioners’ time. Consequently, this prevents them from dedicatingthemselves to truly essential pursuits, such as the self-knowledge demanded by the Delphicmaxim.Plato illustrates the rejection of these exercises by having Phaedrus adopt the technical jargonof physicians and rhetoricians, which Socrates then subtly mocks in his responses.Furthermore, the physical postures of the characters—first walking through the countryside,then lying down in the grass—echo this double condemnation of the unsound sophisticationfound in both Herodicus’ medicine and Lysias’ rhetoric. Ultimately, these two flawedpractices serve as the negative counterparts to the genuine Hippocratic medicine and Pericleanrhetoric praised at the end of the dialogue.\n\nView Event →",
-      "start_date": "2026-12-04T16:10:00-05:00",
+      "id": "evt_columbia_classics_99ae420ff5",
+      "name": "Classics Department Lecture Series: Umberto Verdura (Columbia University)",
+      "description": "Tuesday, December 15, 2026\n\n\n\n4:10 PM\n\n5:10 PM\n\n\n16:10\n\n17:10\n\n\n\n                \n                  Department of Classics at Columbia University in the City of New York\n                \n                (map)\n\n\nGoogle Calendar\n\nICS\n\nTitle: Apuleius' The Golden Ass as a Hieroglyphic Book\n\nView Event →",
+      "start_date": "2026-12-15T16:10:00-05:00",
       "end_date": "",
       "source": "columbia",
       "source_group": "columbia_classics",
@@ -247,110 +247,6 @@
       }
     },
     {
-      "id": "evt_nyu_eng_2d1d2fe4",
-      "name": "Engineering Tissue Repair: from Biomaterials to the Microbiome",
-      "type": "Seminar",
-      "location_id": "loc_nyu_tandon",
-      "community_id": "com_nyu_tandon",
-      "description": "",
-      "start_date": "2026-11-23T11:00:00-05:00",
-      "end_date": "2026-11-23T12:00:00-05:00",
-      "category": [
-        "TECH",
-        "SCIENCE"
-      ],
-      "source": "nyu_engineering",
-      "source_group": "NYU Engineering",
-      "source_name": "NYU Tandon School of Engineering",
-      "metadata": {
-        "source_url": "https://engineering.nyu.edu/events/2026/11/23/engineering-tissue-repair-biomaterials-microbiome",
-        "source_name": "NYU Tandon School of Engineering",
-        "venue": {
-          "name": "NYU Tandon School of Engineering",
-          "address": "6 MetroTech Center, Brooklyn, NY 11201",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "NYU Tandon School of Engineering",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Tandon School of Engineering",
-          "event_type": "Lecture / Panel",
-          "image_url": null
-        }
-      }
-    },
-    {
-      "id": "evt_nyu_eng_a5fb7dda",
-      "name": "Research Seminar: Alessandro Rizzo",
-      "type": "Seminar",
-      "location_id": "loc_nyu_tandon",
-      "community_id": "com_nyu_tandon",
-      "description": "",
-      "start_date": "2026-11-23T13:00:00-05:00",
-      "end_date": "2026-11-23T14:00:00-05:00",
-      "category": [
-        "TECH",
-        "SCIENCE"
-      ],
-      "source": "nyu_engineering",
-      "source_group": "NYU Engineering",
-      "source_name": "NYU Tandon School of Engineering",
-      "metadata": {
-        "source_url": "https://engineering.nyu.edu/events/2026/11/23/research-seminar-alessandro-rizzo",
-        "source_name": "NYU Tandon School of Engineering",
-        "venue": {
-          "name": "NYU Tandon School of Engineering",
-          "address": "6 MetroTech Center, Brooklyn, NY 11201",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "NYU Tandon School of Engineering",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Tandon School of Engineering",
-          "event_type": "Lecture / Panel",
-          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2025-03/AleSitesSmall.jpg?h=01acfde9&itok=LKIXn9Tg"
-        }
-      }
-    },
-    {
-      "id": "evt_nyu_eng_18caf3bf",
-      "name": "Connected Vehicles and the Future of Transportation Infrastructure Funding",
-      "type": "Seminar",
-      "location_id": "loc_nyu_tandon",
-      "community_id": "com_nyu_tandon",
-      "description": "",
-      "start_date": "2026-11-24T12:00:00-05:00",
-      "end_date": "2026-11-24T13:00:00-05:00",
-      "category": [
-        "TECH"
-      ],
-      "source": "nyu_engineering",
-      "source_group": "NYU Engineering",
-      "source_name": "NYU Tandon School of Engineering",
-      "metadata": {
-        "source_url": "https://engineering.nyu.edu/events/2026/11/24/connected-vehicles-and-future-transportation-infrastructure-funding",
-        "source_name": "NYU Tandon School of Engineering",
-        "venue": {
-          "name": "NYU Tandon School of Engineering",
-          "address": "6 MetroTech Center, Brooklyn, NY 11201",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "NYU Tandon School of Engineering",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Tandon School of Engineering",
-          "event_type": "Lecture / Panel",
-          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2025-02/shutterstock_788473492%20Large.jpeg?h=1c9b88c9&itok=K0U6iFDO"
-        }
-      }
-    },
-    {
       "id": "evt_nyu_eng_3b186826",
       "name": "Using programmable signaling to tune therapeutic immune cell state",
       "type": "Seminar",
@@ -385,8 +281,43 @@
       }
     },
     {
-      "id": "evt_nyu_eng_b2dcbb26",
-      "name": "Research Seminar | Marios M. Polycarpou: Designing Feedback Systems for Rare but Devastating Events",
+      "id": "evt_nyu_eng_c7876e07",
+      "name": "Learning to Control Quantum Devices with Natalia Ares",
+      "type": "Seminar",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-11-30T11:00:00-05:00",
+      "end_date": "2026-11-30T12:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "TECH"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/11/30/learning-control-quantum-devices-natalia-ares",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Lecture / Panel",
+          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2026-11/BluePrint_N_Ares_9.jpg_0.webp?h=856b411c&itok=1-h4PLmo"
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_eng_baaa30b0",
+      "name": "Designing Feedback Systems for Rare but Devastating Events",
       "type": "Seminar",
       "location_id": "loc_nyu_tandon",
       "community_id": "com_nyu_tandon",
@@ -394,14 +325,13 @@
       "start_date": "2026-11-30T13:00:00-05:00",
       "end_date": "2026-11-30T14:00:00-05:00",
       "category": [
-        "TECH",
-        "SCIENCE"
+        "TECH"
       ],
       "source": "nyu_engineering",
       "source_group": "NYU Engineering",
       "source_name": "NYU Tandon School of Engineering",
       "metadata": {
-        "source_url": "https://engineering.nyu.edu/events/2026/11/30/research-seminar-marios-m-polycarpou-designing-feedback-systems-rare-devastating",
+        "source_url": "https://engineering.nyu.edu/events/2026/11/30/designing-feedback-systems-rare-devastating-events",
         "source_name": "NYU Tandon School of Engineering",
         "venue": {
           "name": "NYU Tandon School of Engineering",
@@ -416,6 +346,41 @@
           "department": "Tandon School of Engineering",
           "event_type": "Lecture / Panel",
           "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2023-03/Screen%20Shot%202023-03-16%20at%2012.39.47%20PM.png?h=3ef20017&itok=mjlfAUdQ"
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_eng_2e35af9d",
+      "name": "Ph.D. Dissertation Defense: Equitable Access to Social and Physical Infrastructure Systems",
+      "type": "Seminar",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-11-30T14:30:00-05:00",
+      "end_date": "2026-11-30T15:30:00-05:00",
+      "category": [
+        "TECH",
+        "SOCIAL"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/11/30/phd-dissertation-defense-equitable-access-social-and-physical-infrastructure",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Lecture / Panel",
+          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2026-11/callie-clark-phd-defense.jpg?h=f3678831&itok=kVtE731R"
         }
       }
     },
@@ -488,8 +453,8 @@
       }
     },
     {
-      "id": "evt_nyu_eng_380301e0",
-      "name": "Peter Carr Seminar Series: Andrey Itkin and Steven A. Campbell",
+      "id": "evt_nyu_eng_dc3f1d8a",
+      "name": "Peter Carr Seminar Series: Andrey Itkin and Steven Campbell",
       "type": "Seminar",
       "location_id": "loc_nyu_tandon",
       "community_id": "com_nyu_tandon",
@@ -518,6 +483,40 @@
           "department": "Tandon School of Engineering",
           "event_type": "Lecture / Panel",
           "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2024-09/pc-seminar-logo-v5.png?h=efa87774&itok=zSTxg4eg"
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_eng_779d217e",
+      "name": "Fireside Chat with Gordon Meth, ITE International President",
+      "type": "Seminar",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-12-03T17:00:00-05:00",
+      "end_date": "2026-12-03T18:00:00-05:00",
+      "category": [
+        "TECH"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/12/03/fireside-chat-gordon-meth-ite-international-president",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Lecture / Panel",
+          "image_url": null
         }
       }
     },
@@ -694,6 +693,41 @@
       }
     },
     {
+      "id": "evt_nyu_eng_3064e292",
+      "name": "Columbia-NYU Financial Engineering Colloquium: Rene Aïd and Yuhua Zhu",
+      "type": "Seminar",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-12-10T16:00:00-05:00",
+      "end_date": "2026-12-10T17:00:00-05:00",
+      "category": [
+        "TECH",
+        "SCIENCE"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/12/10/columbia-nyu-financial-engineering-colloquium-rene-aid-and-yuhua-zhu",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Lecture / Panel",
+          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2024-12/columbia-fre-logo-final.png?h=d08f423e&itok=mPwWONY2"
+        }
+      }
+    },
+    {
       "id": "evt_nyu_eng_64ba7ac9",
       "name": "Chemists' Club: 2026 Eggnog Gala",
       "type": "Career",
@@ -759,6 +793,75 @@
           "department": "Tandon School of Engineering",
           "event_type": "Lecture / Panel",
           "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2026-11/katsuo.jpg?h=7137f8c3&itok=lXr9Q5-C"
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_eng_7b1e6aed",
+      "name": "Transportation and Environmental Engineering Capstone Final Presentations",
+      "type": "Academic",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-12-16T09:15:00-05:00",
+      "end_date": "2026-12-16T10:15:00-05:00",
+      "category": [
+        "TECH",
+        "SCIENCE"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/12/16/transportation-and-environmental-engineering-capstone-final-presentations",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Special",
+          "image_url": null
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_eng_c46da03e",
+      "name": "IDM Fall Showcase 2026",
+      "type": "Academic",
+      "location_id": "loc_nyu_tandon",
+      "community_id": "com_nyu_tandon",
+      "description": "",
+      "start_date": "2026-12-16T17:00:00-05:00",
+      "end_date": "2026-12-16T18:00:00-05:00",
+      "category": [
+        "TECH"
+      ],
+      "source": "nyu_engineering",
+      "source_group": "NYU Engineering",
+      "source_name": "NYU Tandon School of Engineering",
+      "metadata": {
+        "source_url": "https://engineering.nyu.edu/events/2026/12/16/idm-fall-showcase-2026",
+        "source_name": "NYU Tandon School of Engineering",
+        "venue": {
+          "name": "NYU Tandon School of Engineering",
+          "address": "6 MetroTech Center, Brooklyn, NY 11201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Tandon School of Engineering",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Tandon School of Engineering",
+          "event_type": "Annual Event,  \nSpecial",
+          "image_url": "https://engineering.nyu.edu/sites/default/files/styles/cinema_extra_small_default_1x/public/2026-11/IDM-Fall-2026-Showcase.jpg?h=d1cb525d&itok=rxS0P6y-"
         }
       }
     },
@@ -883,7 +986,7 @@
       "source": "luma"
     },
     {
-      "id": "c7f94843d6ae5f3af4e45995530d3484",
+      "id": "669f0bfda297fbef32854ed7cd860215",
       "name": "DeSciNYC Talk and Meetup with ResearchHub Co-Founder",
       "title": "DeSciNYC Talk and Meetup with ResearchHub Co-Founder",
       "institution": "DeSciNYC",
@@ -907,7 +1010,7 @@
       "source": "luma"
     },
     {
-      "id": "ca3c6df4ac4a2160262fb1b3d2911274",
+      "id": "9c3c0124c8a388881305d6ed27b2e643",
       "name": "DeSciNYC + PsiCombinator Demo Day",
       "title": "DeSciNYC + PsiCombinator Demo Day",
       "institution": "DeSciNYC",
@@ -943,7 +1046,7 @@
       "source": "luma"
     },
     {
-      "id": "c184f7e9ca18e03e92db82771fe6ca8f",
+      "id": "a8f94472736612ba98cb6fa8ad04b09a",
       "name": "DeSciNYC #9 w/ Speaker TBA",
       "title": "DeSciNYC #9 w/ Speaker TBA",
       "institution": "DeSciNYC",
@@ -967,7 +1070,7 @@
       "source": "luma"
     },
     {
-      "id": "c3fbf1e58ef4472787b383b4e7a945dc",
+      "id": "af6e7e471faadeeca0b74fca104a04ed",
       "name": "DeSciNYC - Focused Ultrasound and Longevity",
       "title": "DeSciNYC - Focused Ultrasound and Longevity",
       "institution": "DeSciNYC",
@@ -979,7 +1082,7 @@
       "source": "luma"
     },
     {
-      "id": "e99544c6c494718f59e801f59a5ae91b",
+      "id": "abf59cff36014de4009a653738c5b2c5",
       "name": "DeSciNYC - The Enhanced Games",
       "title": "DeSciNYC - The Enhanced Games",
       "institution": "DeSciNYC",
@@ -1003,7 +1106,7 @@
       "source": "luma"
     },
     {
-      "id": "d17752c335a04bcb06949f21231b7483",
+      "id": "d32fea9400cadcfc3e2740b255c9f51e",
       "name": "DeSciNYC - Prophetic AI",
       "title": "DeSciNYC - Prophetic AI",
       "institution": "DeSciNYC",
@@ -1015,7 +1118,7 @@
       "source": "luma"
     },
     {
-      "id": "75cf0d87e45a86aa451d10cf14b9aa2c",
+      "id": "61b07495570ac303f7ad88f9d238a641",
       "name": "[CANCELED] DeSciNYC - Elemind Technologies",
       "title": "[CANCELED] DeSciNYC - Elemind Technologies",
       "institution": "DeSciNYC",
@@ -1027,7 +1130,7 @@
       "source": "luma"
     },
     {
-      "id": "a21ff0b9c921d89d73cac12869b36339",
+      "id": "814f71533054cd4d0aa5871698600e72",
       "name": "DeSciNYC - Bioelectricity with Professor Michael Levin, NYC #TechW",
       "title": "DeSciNYC - Bioelectricity with Professor Michael Levin, NYC #TechW",
       "institution": "DeSciNYC",
@@ -1039,7 +1142,7 @@
       "source": "luma"
     },
     {
-      "id": "da83bfda41b36e3bceab7af228e6c53f",
+      "id": "01b53d04773fbeec6baf266bdf94c8c9",
       "name": "DeSciNYC - \"Wrecking My Gut For Fun and Science\" with Scott Hickle",
       "title": "DeSciNYC - \"Wrecking My Gut For Fun and Science\" with Scott Hickle",
       "institution": "DeSciNYC",
@@ -1579,9 +1682,9 @@
       "source": "luma"
     },
     {
-      "id": "08541b952b1f1bc8271a18dd430dcabf",
-      "name": "DeSciNYC: Bananas [Virtual]",
-      "title": "DeSciNYC: Bananas [Virtual]",
+      "id": "bde16e0a2cf29c9d9933d5d17ab4b663",
+      "name": "DeSciNYC: BananaFest [Virtual]",
+      "title": "DeSciNYC: BananaFest [Virtual]",
       "institution": "DeSciNYC",
       "date": "November 24, 2026 at 01:00 AM",
       "description": "Get up-to-date information at: https://luma.com/descinyc55",
@@ -1589,33 +1692,6 @@
       "category": "Science",
       "source_url": null,
       "source": "luma"
-    },
-    {
-      "id": "evt_jtsa_d4b7dd16",
-      "name": "Anticipatory Memory: Remembering the Future",
-      "type": "Seminar",
-      "location_id": "loc_virtual",
-      "community_id": "com_jtsa",
-      "description": "Join Rabbi Gordon Tucker for a discussion about how a vision of the future can shape our choices in the present.",
-      "start_date": "2026-11-23T12:00:00-05:00",
-      "end_date": "2026-11-23T13:00:00-05:00",
-      "category": [
-        "RELIGION"
-      ],
-      "source": "jtsa",
-      "source_group": "Independent",
-      "metadata": {
-        "source_url": "https://www.jtsa.edu/event/anticipatory-memory-remembering-the-future/",
-        "source_name": "JTSA Events Calendar",
-        "venue": {
-          "name": "Online Event",
-          "type": "virtual"
-        },
-        "organizer": {
-          "name": "Jewish Theological Seminary",
-          "type": "organizer"
-        }
-      }
     },
     {
       "id": "evt_jtsa_475cf994",
@@ -1836,19 +1912,79 @@
       }
     },
     {
-      "id": "evt_nyas_608ba41f",
-      "name": "Scientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access",
+      "id": "evt_jtsa_d9a45bb8",
+      "name": "Biblical Hebrew I: Jumpstart Your Biblical Hebrew (spring afternoon)",
+      "type": "Academic",
+      "location_id": "loc_virtual",
+      "community_id": "com_jtsa",
+      "description": "Afternoon session. In ten live online sessions, dive into the fundamentals of grammar.",
+      "start_date": "2027-02-10T12:00:00-05:00",
+      "end_date": "2027-02-10T13:00:00-05:00",
+      "category": [
+        "ARTS"
+      ],
+      "source": "jtsa",
+      "source_group": "Independent",
+      "metadata": {
+        "source_url": "https://www.jtsa.edu/event/biblical-hebrew-i-spring-2027-afternoon/",
+        "source_name": "JTSA Events Calendar",
+        "venue": {
+          "name": "Online Event",
+          "type": "virtual"
+        },
+        "organizer": {
+          "name": "Jewish Theological Seminary",
+          "type": "organizer"
+        }
+      }
+    },
+    {
+      "id": "evt_nyas_ff991ed5",
+      "name": "Lyceum Society: World War II and the Transformation of America",
       "type": "Seminar",
       "location_id": "loc_virtual",
       "community_id": "com_nyas",
       "description": "\n\n\n\n\n\n\nNYAS  |\n\t\t\t\t\tBlavatnik Awards | \n\t\t\t\t\tISR | \n\t\t\t\t\t \n\t\t\t\t\t\tAnnals\n\n\nBlog ·\n\t\t\t\t\tEvent Calendar\n\nBecome a Member\n\n\nSupport Us\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAbout Us Overview\nMission & Values\nWhat We Do\nWho We Are\nOur History\nRent Our Space\nNews & Media\nCareers\n\n\nFeatured Topics Overview\nHealth & Disease\nScience in Society\nSTEM Pathways\nSustainable Planet\nTechnology & Innovation\n\n\nLearning Overview\nHigh School Research Programs\nProfessional Learning\nSchool & Community Programs\n\n\nIdeas & Insights Overview\n",
-      "start_date": "2026-12-09T18:00:00-05:00",
-      "end_date": "2026-12-09T20:00:00-05:00",
+      "start_date": "2026-12-07T18:00:00-05:00",
+      "end_date": "2026-12-07T20:00:00-05:00",
       "category": [
         "EDUCATION",
         "ENVIRONMENTAL",
         "TECHNOLOGY",
         "SOCIAL",
+        "SCIENCE"
+      ],
+      "source": "nyas",
+      "source_group": "Independent",
+      "metadata": {
+        "source_url": "https://www.nyas.org/shaping-science/events-calendar/",
+        "source_name": "New York Academy of Sciences Events Calendar",
+        "venue": {
+          "name": "Online Event",
+          "type": "virtual"
+        },
+        "organizer": {
+          "name": "The New York Academy of Sciences",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "event_type": "Virtual",
+          "is_member_free": true
+        }
+      }
+    },
+    {
+      "id": "evt_nyas_608ba41f",
+      "name": "Scientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access",
+      "type": "Seminar",
+      "location_id": "loc_virtual",
+      "community_id": "com_nyas",
+      "description": "\n\n\nFree for Members \n\n\nVirtual Event \n\nScientific Publishing at the Edge: Trust and Authority in the Age of AI and Open Access \n\n\t\t\t\t\tDec 09,  2026\t\t\t\t\t\n \n\n\n\t\t\t\t\t09\t\t\t\t\t\n\n\t\t\t\t\t Dec\t\t\t\t\t\n\n\n \n",
+      "start_date": "2026-12-09T18:00:00-05:00",
+      "end_date": "2026-12-09T20:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "TECHNOLOGY",
         "SCIENCE"
       ],
       "source": "nyas",
@@ -2784,98 +2920,6 @@
       }
     },
     {
-      "id": "evt_nyu_physics_event7817",
-      "name": "AI-Assisted Physics Research: Experiences and Caveats",
-      "description": "In this talk, I will share my experiences of using AI in theoretical physics research. I will first discuss how the AI chatbox can help understand and push forward a project under human's control. Then, I will discuss how AI agents work, from giving them specific calculation tasks to asking them to explore a vague research idea. I will discuss some difficulties I encountered during this AI-assisted workflow. In particular, sometimes the agent moved away from the physical setting of the project, or continued developing an argument before I understood the previous steps. Based on these experiences, I will discuss how to better work with AI, check its results, and keep track of the direction of a research project. The focus will be on practical research experience rather than the technical details of AI, so no prior knowledge of AI is needed.",
-      "start_date": "2026-11-23T12:30:00-05:00",
-      "end_date": "2026-11-23T13:30:00-05:00",
-      "location_id": null,
-      "community_id": null,
-      "category": [
-        "SCIENCE",
-        "EDUCATION"
-      ],
-      "source": "nyu_physics",
-      "source_group": "nyu_physics",
-      "metadata": {
-        "source_url": "http://physics.nyu.edu/events.html#event7817",
-        "url": "http://physics.nyu.edu/events.html#event7817",
-        "source_name": "NYU Physics Events",
-        "venue": {
-          "name": "NYU Physics",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "NYU Physics Department",
-          "type": "organizer"
-        },
-        "scraped_at": "2026-11-22T08:56:13.537474-05:00",
-        "original_source": "NYU Physics",
-        "speaker": "Other Center for Cosmology and Particle Physics Events",
-        "institution": "November 23, 2026 Monday 12:30 PM+726Broadway, 940, CCPP Seminar(ccpp)CCPP Brown BagXingyang YuFirstPrinciplesAI-Assisted Physics Research: Experiences and CaveatsIn this talk, I will share my experiences of using AI in theoretical physics research. I will first discuss how the AI chatbox can help understand and push forward a project under human's control. Then, I will discuss how AI agents work, from giving them specific calculation tasks to asking them to explore a vague research idea. I will discuss some difficulties I encountered during this AI-assisted workflow. In particular, sometimes the agent moved away from the physical setting of the project, or continued developing an argument before I understood the previous steps. Based on these experiences, I will discuss how to better work with AI, check its results, and keep track of the direction of a research project. The focus will be on practical research experience rather than the technical details of AI, so no prior knowledge of AI is needed.",
-        "event_type": "ccpp",
-        "extraction_method": "html_parsing",
-        "links": [
-          {
-            "type": "other",
-            "text": "Broadway",
-            "url": "http://as.nyu.edu/physics/information.html"
-          },
-          {
-            "type": "series",
-            "text": "ccpp",
-            "url": "http://physics.nyu.edu/events.html?EventsPage=ccpp"
-          }
-        ]
-      }
-    },
-    {
-      "id": "evt_nyu_physics_event7850",
-      "name": "From the First Stars to New Physics: Constraints and Predictions Across the Spectrum",
-      "description": "Recent and upcoming observations of Cosmic Dawn and the Epoch of Reionization are opening new opportunities to study the earliest stars and galaxies, as well as physics beyond the Standard Model. In this talk, I will combine observations of high-redshift UV luminosity functions, the CMB optical depth, quasar absorption spectra, and the soft cosmic X-ray background to constrain the formation history and radiative properties of the earliest stellar populations. I will then show how these constraints sharpen predictions for the global 21-cm signal during Cosmic Dawn and reveal the conditions under which Population III stars may produce a distinctive signature. By reducing astrophysical uncertainties, this framework also enables more robust searches for new physics using the 21-cm signal, helping disentangle possible new-physics signatures from conventional astrophysical effects. As a concrete example, I will investigate scenarios in which non-gravitational interactions between the dark and visible sectors lead to additional cooling of the baryonic gas during Cosmic Dawn.",
-      "start_date": "2026-11-23T14:00:00-05:00",
-      "end_date": "2026-11-23T15:00:00-05:00",
-      "location_id": null,
-      "community_id": null,
-      "category": [
-        "SCIENCE",
-        "EDUCATION"
-      ],
-      "source": "nyu_physics",
-      "source_group": "nyu_physics",
-      "metadata": {
-        "source_url": "http://physics.nyu.edu/events.html#event7850",
-        "url": "http://physics.nyu.edu/events.html#event7850",
-        "source_name": "NYU Physics Events",
-        "venue": {
-          "name": "NYU Physics",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "NYU Physics Department",
-          "type": "organizer"
-        },
-        "scraped_at": "2026-11-22T08:56:13.537737-05:00",
-        "original_source": "NYU Physics",
-        "speaker": "Other Center for Cosmology and Particle Physics Events",
-        "institution": "November 23, 2026 Monday 2:00 PM+726Broadway, 940, CCPP Seminar(ccpp)Informal HEP TalkOmer KatzTel AvivFrom the First Stars to New Physics: Constraints and Predictions Across the SpectrumRecent and upcoming observations of Cosmic Dawn and the Epoch of Reionization are opening new opportunities to study the earliest stars and galaxies, as well as physics beyond the Standard Model. In this talk, I will combine observations of high-redshift UV luminosity functions, the CMB optical depth, quasar absorption spectra, and the soft cosmic X-ray background to constrain the formation history and radiative properties of the earliest stellar populations. I will then show how these constraints sharpen predictions for the global 21-cm signal during Cosmic Dawn and reveal the conditions under which Population III stars may produce a distinctive signature. By reducing astrophysical uncertainties, this framework also enables more robust searches for new physics using the 21-cm signal, helping disentangle possible new-physics signatures from conventional astrophysical effects. As a concrete example, I will investigate scenarios in which non-gravitational interactions between the dark and visible sectors lead to additional cooling of the baryonic gas during Cosmic Dawn.",
-        "event_type": "ccpp",
-        "extraction_method": "html_parsing",
-        "links": [
-          {
-            "type": "other",
-            "text": "Broadway",
-            "url": "http://as.nyu.edu/physics/information.html"
-          },
-          {
-            "type": "series",
-            "text": "ccpp",
-            "url": "http://physics.nyu.edu/events.html?EventsPage=ccpp"
-          }
-        ]
-      }
-    },
-    {
       "id": "evt_nyu_physics_event7849",
       "name": "Learning to Control Quantum Devices",
       "description": "Operating quantum devices requires navigating high-dimensional parameter spaces, where device behaviour can be difficult to model and predict. As these systems grow in complexity, machine learning offers a route not only to automating their operation, but also to uncovering device characteristics that would otherwise remain inaccessible.In this seminar, I will show how machine learning is reshaping the characterisation and control of quantum devices. I will present recent advances in autonomous spin-qubit operation, including the first fully autonomous tuning of a spin qubit [1] and the systematic characterisation of key qubit parameters such as dephasing time and quality factor [2]. Beyond automation, I will show how machine learning can optimise quantum-device design [3], and how physics-aware approaches can reveal hidden device characteristics such as the disorder potential, providing insight into the origins of performance limitations and device-to-device variability [4].At the nanoscale, fluctuations are an intrinsic part of device behaviour, and these stochastic processes, which must be understood for reliable operation, can also be harnessed to realise new functionality. I will discuss the realisation of a nanoscale clock powered by individual electron-tunnelling events [5], and how such devices provide a platform for investigating the interplay between thermodynamics, information, and learning, including the energetic and entropic resources required for information processing at the nanoscale.References[1] J. Schuff, M. J. Carballido, M. Kotzagiannidis, J. C. Calvo, M. Caselli, J. Rawling, D. L. Craig, B. van Straaten, B. Severin, F. Fedele, S. Svab, P. Chevalier Kwon, R. S. Eggli, T. Patlatiuk, N. Korda, D. Zumbühl, N. Ares. Fully autonomous tuning of a spin qubit. Nature Electronics 9, 304 (2026)[2] C. Carlsson, J. Saez-Mollejo, F. Fedele, S. Calcaterra, D. Chrastina, G. Isella, G. Katsaros, N. Ares. Automated all-RF tuning for spin qubit readout and control. arXiv:2506.10834.[3] M. Rychetsky, V. Duruisseaux, F. Shah, D. L. Craig, M. Ni, G. Katsaros, T. L. Patti, A. Anandkumar, N. Ares. FNO-Based Inverse Co-Design of Semiconducting Quantum-Dot Devices. arXiv:2611.06994.[4] D.L. Craig, H. Moon, F. Fedele, D.T. Lennon, B. Van Straaten, F. Vigneau, L.C. Camenzind, D.M. Zumbühl, G.A.D. Briggs, M.A. Osborne, D. Sejdinovic, N. Ares, Bridging the reality gap in quantum devices with physics-aware machine learning. Phys. Rev. X 14, 011001 (2024)[5] V. Wadhia, F. Meier, F. Fedele, R. Silva, N. Nurgalieva, D. L. Craig, D. Jirovec, J. Saez-Mollejo, A. Ballabio, D. Chrastina, G. Isella, M. Huber, M. T. Mitchison, P. Erker, N. Ares. Entropic Costs of Extracting Classical Ticks from a Quantum Clock. Phys. Rev. Lett. 135, 200407 (2025)",
@@ -2901,7 +2945,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.538179-05:00",
+        "scraped_at": "2026-11-29T09:32:49.872048-05:00",
         "original_source": "NYU Physics",
         "speaker": "Physics Colloquia",
         "institution": "November 30, 2026 Monday 11:00 AM+726Broadway, Room 1067(colloquia)Natalia AresUniversity of OxfordLearning to Control Quantum DevicesOperating quantum devices requires navigating high-dimensional parameter spaces, where device behaviour can be difficult to model and predict. As these systems grow in complexity, machine learning offers a route not only to automating their operation, but also to uncovering device characteristics that would otherwise remain inaccessible.In this seminar, I will show how machine learning is reshaping the characterisation and control of quantum devices. I will present recent advances in autonomous spin-qubit operation, including the first fully autonomous tuning of a spin qubit [1] and the systematic characterisation of key qubit parameters such as dephasing time and quality factor [2]. Beyond automation, I will show how machine learning can optimise quantum-device design [3], and how physics-aware approaches can reveal hidden device characteristics such as the disorder potential, providing insight into the origins of performance limitations and device-to-device variability [4].At the nanoscale, fluctuations are an intrinsic part of device behaviour, and these stochastic processes, which must be understood for reliable operation, can also be harnessed to realise new functionality. I will discuss the realisation of a nanoscale clock powered by individual electron-tunnelling events [5], and how such devices provide a platform for investigating the interplay between thermodynamics, information, and learning, including the energetic and entropic resources required for information processing at the nanoscale.References[1] J. Schuff, M. J. Carballido, M. Kotzagiannidis, J. C. Calvo, M. Caselli, J. Rawling, D. L. Craig, B. van Straaten, B. Severin, F. Fedele, S. Svab, P. Chevalier Kwon, R. S. Eggli, T. Patlatiuk, N. Korda, D. Zumbühl, N. Ares. Fully autonomous tuning of a spin qubit. Nature Electronics 9, 304 (2026)[2] C. Carlsson, J. Saez-Mollejo, F. Fedele, S. Calcaterra, D. Chrastina, G. Isella, G. Katsaros, N. Ares. Automated all-RF tuning for spin qubit readout and control. arXiv:2506.10834.[3] M. Rychetsky, V. Duruisseaux, F. Shah, D. L. Craig, M. Ni, G. Katsaros, T. L. Patti, A. Anandkumar, N. Ares. FNO-Based Inverse Co-Design of Semiconducting Quantum-Dot Devices. arXiv:2611.06994.[4] D.L. Craig, H. Moon, F. Fedele, D.T. Lennon, B. Van Straaten, F. Vigneau, L.C. Camenzind, D.M. Zumbühl, G.A.D. Briggs, M.A. Osborne, D. Sejdinovic, N. Ares, Bridging the reality gap in quantum devices with physics-aware machine learning. Phys. Rev. X 14, 011001 (2024)[5] V. Wadhia, F. Meier, F. Fedele, R. Silva, N. Nurgalieva, D. L. Craig, D. Jirovec, J. Saez-Mollejo, A. Ballabio, D. Chrastina, G. Isella, M. Huber, M. T. Mitchison, P. Erker, N. Ares. Entropic Costs of Extracting Classical Ticks from a Quantum Clock. Phys. Rev. Lett. 135, 200407 (2025)",
@@ -2947,7 +2991,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.538556-05:00",
+        "scraped_at": "2026-11-29T09:32:49.872729-05:00",
         "original_source": "NYU Physics",
         "speaker": "Center for Quantum Phenomena Seminars",
         "institution": "November 30, 2026 Monday 3:30 PM+726Broadway, 940, CQP Seminar(cqp)Special CQP SeminarEphraim  ShahmoonWeizmann InstituteQuantum states and phases of collective radiation phenomena",
@@ -2993,7 +3037,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.538723-05:00",
+        "scraped_at": "2026-11-29T09:32:49.872994-05:00",
         "original_source": "NYU Physics",
         "speaker": "Soft Condensed Matter Seminars",
         "institution": "December 1, 2026 Tuesday 9:30 AM+Hybrid: 726 Bdwy, 871 and Zoom(csmr)Tuesday Morning SeminarBuming Guo (Chaikin) and Akshada Pradhan (Martiniani)",
@@ -3010,8 +3054,8 @@
     },
     {
       "id": "evt_nyu_physics_event7851",
-      "name": "ccpp - Other Center for Cosmology and Particle Physics Events",
-      "description": "Speaker: Other Center for Cosmology and Particle Physics Events | Institution: December 1, 2026 Tuesday 11:00 AM+726Broadway, 940, CCPP Seminar(ccpp)Informal HEP TalkChristos LitosUniversity of Florida | Event Type: ccpp",
+      "name": "Observational Signatures of Cosmic Strings",
+      "description": "Cosmic strings are a well-motivated source of a stochastic gravitational-wave background, now probed by pulsar timing arrays and soon by space- and ground-based interferometers. In this talk, I will present a semi-analytical framework that computes the full gravitational-wave spectrum of a string network, from super-horizon infrared modes to the sub-correlation ultraviolet. I will then discuss the extension of this framework to CMB anisotropies sourced by string networks.",
       "start_date": "2026-12-01T11:00:00-05:00",
       "end_date": "2026-12-01T12:00:00-05:00",
       "location_id": null,
@@ -3034,10 +3078,10 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.538913-05:00",
+        "scraped_at": "2026-11-29T09:32:49.873385-05:00",
         "original_source": "NYU Physics",
         "speaker": "Other Center for Cosmology and Particle Physics Events",
-        "institution": "December 1, 2026 Tuesday 11:00 AM+726Broadway, 940, CCPP Seminar(ccpp)Informal HEP TalkChristos LitosUniversity of Florida",
+        "institution": "December 1, 2026 Tuesday 11:00 AM+726Broadway, 940, CCPP Seminar(ccpp)Informal HEP TalkChristos LitosUniversity of FloridaObservational Signatures of Cosmic StringsCosmic strings are a well-motivated source of a stochastic gravitational-wave background, now probed by pulsar timing arrays and soon by space- and ground-based interferometers. In this talk, I will present a semi-analytical framework that computes the full gravitational-wave spectrum of a string network, from super-horizon infrared modes to the sub-correlation ultraviolet. I will then discuss the extension of this framework to CMB anisotropies sourced by string networks.",
         "event_type": "ccpp",
         "extraction_method": "html_parsing",
         "links": [
@@ -3080,7 +3124,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.539113-05:00",
+        "scraped_at": "2026-11-29T09:32:49.873678-05:00",
         "original_source": "NYU Physics",
         "speaker": "Astrophysics and Relativity Seminars",
         "institution": "December 1, 2026 Tuesday 2:00 PM+726Broadway, 940, CCPP Seminar(astro)Suvi GezariUniversity of MarylandUsing Tidal Disruption Events as Probes of Massive Black Hole Formation and Growth Over Cosmic TimeThe tidal disruption of a star that wanders too close to a central black hole is a unique probe of quiescent supermassive black holes lurking in the nuclei of galaxies.  We have demonstrated the ability to discover and spectroscopically classify large samples of tidal disruption events (TDEs) in the optical from the Zwicky Transient Facility (ZTF) Northern Sky Survey, with systematic high-energy follow-up with Swift and XMM-Newton. From these efforts, we now know the spectroscopic signatures, multi-wavelength properties, and host galaxy preferences of TDEs, and can begin to use TDEs as powerful probes of massive black hole demographics in quiescent galaxies.  One of the most exciting applications of TDEs is the ability to probe intermediate mass black holes (IMBHs) that are expected to reside in dwarf galaxies, with demographics that encode the seeding mechanism of massive black holes in the early Universe.  I will outline our strategy in the next decade for searching for TDEs across the black hole mass function, and over cosmic time, by extending our sensitivity to TDEs to lower central black hole masses and higher redshifts, by exploiting the discovery power of the next generation of wide-field time domain surveys, including Rubin, Roman, ULTRASAT, and UVEX.",
@@ -3126,7 +3170,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.539301-05:00",
+        "scraped_at": "2026-11-29T09:32:49.873960-05:00",
         "original_source": "NYU Physics",
         "speaker": "Center for Quantum Phenomena Seminars",
         "institution": "December 1, 2026 Tuesday 2:00 PM+726Broadway, 1067, CQP Seminar(cqp)Victor  GalitskiUniversity of MarylandFrom Physical Hamiltonians to Quantum Neural Networks and BackThis talk will review our recent work on exploring the analogy between spin systems and neural networks - classical and quantum. First, a one-to-one correspondence between classical spin models and neural networks (NNs) will be established. Training a NN in this mapping corresponds to a family of Ising spin Hamiltonians parameterized by training time. The Thouless-Anderson-Palmer (TAP) formalism will be used to show that training a NN physically implies the destruction of the spin glass and the emergence of hidden order. A natural quantization of neural networks will be introduced. I will demonstrate its recent successful experimental realization in superconducting and trapped-ion quantum computers. Finally, I will introduce measurement-induced quantum neural networks as the potential near-term case for heuristic quantum advantage on modern-day quantum devices. I'll show preliminary results on the trapped-ion hardware, which allows mid-circuit measurements and feedback crucial for building such networks.",
@@ -3172,7 +3216,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.539486-05:00",
+        "scraped_at": "2026-11-29T09:32:49.874279-05:00",
         "original_source": "NYU Physics",
         "speaker": "High Energy Physics Seminars",
         "institution": "December 2, 2026 Wednesday 2:00 PM+726Broadway, 940, CCPP Seminar(hep)Hongwan LiuBoston University",
@@ -3218,7 +3262,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.539830-05:00",
+        "scraped_at": "2026-11-29T09:32:49.874825-05:00",
         "original_source": "NYU Physics",
         "speaker": "Other Center for Cosmology and Particle Physics Events",
         "institution": "December 3, 2026 Thursday 3:00 PM+726Broadway, 901, Sm Conf(ccpp)JAPD meetingJAPD meeting",
@@ -3234,6 +3278,52 @@
             "type": "series",
             "text": "ccpp",
             "url": "http://physics.nyu.edu/events.html?EventsPage=ccpp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt_nyu_physics_event7855",
+      "name": "The Universe in High Definition: What the Oldest Light Can Still Teach Us about Dark Matter, New Particles, and the First Instant",
+      "description": "The cosmic microwave background (CMB), the oldest light in the universe, has turned cosmology into a precision science, revealing what the universe is made of and how structure grew from tiny primordial fluctuations. Ground-based telescopes have now pushed these measurements to much finer angular scales. I will describe recent results from the Atacama Cosmology Telescope, which strongly test the standard cosmological model, and what happens when they are combined with the DESI galaxy survey, including hints of evolving dark energy and tightening limits on neutrino mass. The Simons Observatory is now observing in Chile and will sharpen these tests further. Looking ahead, I will present CMB-HD, a proposed pair of 30-meter telescopes that would map half the sky with six times finer resolution and six times lower noise than the Simons Observatory. CMB-HD could detect or rule out any new light particles that were in thermal equilibrium with the Standard Model, distinguish between competing models of the infant universe, and reveal the nature of dark matter by measuring its clumping on the scale of dwarf galaxies.",
+      "start_date": "2026-12-03T16:00:00-05:00",
+      "end_date": "2026-12-03T17:00:00-05:00",
+      "location_id": null,
+      "community_id": null,
+      "category": [
+        "SCIENCE",
+        "EDUCATION"
+      ],
+      "source": "nyu_physics",
+      "source_group": "nyu_physics",
+      "metadata": {
+        "source_url": "http://physics.nyu.edu/events.html#event7855",
+        "url": "http://physics.nyu.edu/events.html#event7855",
+        "source_name": "NYU Physics Events",
+        "venue": {
+          "name": "NYU Physics, Room 940",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "NYU Physics Department",
+          "type": "organizer"
+        },
+        "scraped_at": "2026-11-29T09:32:49.875129-05:00",
+        "original_source": "NYU Physics",
+        "speaker": "Physics Colloquia",
+        "institution": "December 3, 2026 Thursday 4:00 PM+726Broadway, Room 940(colloquia)Neelima SehgalStony Brook UniversityThe Universe in High Definition: What the Oldest Light Can Still Teach Us about Dark Matter, New Particles, and the First InstantThe cosmic microwave background (CMB), the oldest light in the universe, has turned cosmology into a precision science, revealing what the universe is made of and how structure grew from tiny primordial fluctuations. Ground-based telescopes have now pushed these measurements to much finer angular scales. I will describe recent results from the Atacama Cosmology Telescope, which strongly test the standard cosmological model, and what happens when they are combined with the DESI galaxy survey, including hints of evolving dark energy and tightening limits on neutrino mass. The Simons Observatory is now observing in Chile and will sharpen these tests further. Looking ahead, I will present CMB-HD, a proposed pair of 30-meter telescopes that would map half the sky with six times finer resolution and six times lower noise than the Simons Observatory. CMB-HD could detect or rule out any new light particles that were in thermal equilibrium with the Standard Model, distinguish between competing models of the infant universe, and reveal the nature of dark matter by measuring its clumping on the scale of dwarf galaxies.",
+        "event_type": "colloquia",
+        "extraction_method": "html_parsing",
+        "links": [
+          {
+            "type": "other",
+            "text": "Broadway",
+            "url": "http://as.nyu.edu/physics/information.html"
+          },
+          {
+            "type": "series",
+            "text": "colloquia",
+            "url": "http://physics.nyu.edu/events.html?EventsPage=colloquia"
           }
         ]
       }
@@ -3264,7 +3354,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.540368-05:00",
+        "scraped_at": "2026-11-29T09:32:49.875949-05:00",
         "original_source": "NYU Physics",
         "speaker": "Soft Condensed Matter Seminars",
         "institution": "December 8, 2026 Tuesday 9:30 AM+Hybrid: 726 Bdwy, 871 and Zoom(csmr)Tuesday Morning SeminarAlex Wofford (Zidovska) and Chessy Chen (Chaikin) Presenting",
@@ -3305,7 +3395,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.540559-05:00",
+        "scraped_at": "2026-11-29T09:32:49.876261-05:00",
         "original_source": "NYU Physics",
         "speaker": "Center for Quantum Phenomena Seminars",
         "institution": "December 8, 2026 Tuesday 11:00 AM+726Broadway, 1067, CQP Seminar(cqp)Michael  ScheerHarvard UniversityA Hierarchy of Exact Lower Bounds on the Laughlin Spectral Gap: a Bootstrap ApproachAlthough the Laughlin state's ability to qualitatively describe many aspects of the fractional quantum Hall effect has long been clear, a rigorous proof that the parent Hamiltonian (the first Haldane pseudopotential) has a spectral gap in the thermodynamic limit has remained open for over four decades. In this talk, we will discuss our recently developed bootstrap approach to deriving positive lower bounds for the spectral gap on the sphere for arbitrary $N_\\Phi$ including in the thermodynamic limit $N_\\Phi \\to \\infty$ [1,2]. Our approach can in principle be generalized to pseudopotentials describing other model wavefunctions such as the Moore--Read state or Read--Rezayi sequence. More generally, this work demonstrates that bootstrap methods can be used to rigorously resolve major open problems in quantum many-body physics.[1] M. G. Scheer, E. Khalaf arXiv:2610.18854 (2026)[2] The Laughlin gap problem was also recently solved in a paper by OpenAI. We emphasize that our work is independent and in many ways preceded the OpenAI result and we will discuss the similarities and differences between the two approaches.",
@@ -3351,7 +3441,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.540903-05:00",
+        "scraped_at": "2026-11-29T09:32:49.876789-05:00",
         "original_source": "NYU Physics",
         "speaker": "High Energy Physics Seminars",
         "institution": "December 9, 2026 Wednesday 2:00 PM+726Broadway, 940, CCPP Seminar(hep)Raffaele Tito D'AgnoloIPhT, Saclay & IAS",
@@ -3397,7 +3487,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.541089-05:00",
+        "scraped_at": "2026-11-29T09:32:49.877074-05:00",
         "original_source": "NYU Physics",
         "speaker": "Center for Quantum Information Physics Seminars",
         "institution": "December 10, 2026 Thursday 11:00 AM+726Broadway, Room 1067(cqip)Bochao XuNational Institute of Standards and TechnologyCorrelating DC SQUID Performance with the Location of Trapped Magnetic Flux Using Scanning SQUID MicroscopyTrapped magnetic vortices are a major source of loss and failure in superconducting digital circuits, which use flux quanta as information carriers. Holes in the ground plane, commonly referred to as moats, are known to be an effective means of mitigating the deleterious effects of residual magnetic flux. Optimizing moat design, however, requires correlating trapped-flux configurations with actual circuit performance. In this talk, I will introduce the scanning SQUID microscope we built at NIST, which combines magnetic imaging with high-speed electrical connection to the circuit. By imaging DC SQUIDs with different moat geometries, we correlate device performance with the locations of trapped vortices during the same cooldown, without disturbing the circuit. We also identify preferential vortex-pinning sites that persist across moat configurations. These results demonstrate how scanning SQUID microscopy can provide feedback for circuit layout, modeling, and failure analysis.",
@@ -3443,7 +3533,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.541250-05:00",
+        "scraped_at": "2026-11-29T09:32:49.877329-05:00",
         "original_source": "NYU Physics",
         "speaker": "Other Center for Cosmology and Particle Physics Events",
         "institution": "December 10, 2026 Thursday 3:00 PM+726Broadway, 901, Sm Conf(ccpp)JAPD meetingJAPD meeting",
@@ -3489,7 +3579,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.541438-05:00",
+        "scraped_at": "2026-11-29T09:32:49.877606-05:00",
         "original_source": "NYU Physics",
         "speaker": "Physics Colloquia",
         "institution": "December 10, 2026 Thursday 4:00 PM+726Broadway, Room 940(colloquia)William D. OliverMassachusetts Institute of TechnologyEmulating the Bose-Hubbard Model with Arrays of Superconducting QubitsIn this talk, we study the propagation, entanglement, and entropy of quantum information using 3x3 and 4x4 arrays of superconducting qubits that emulate the two-dimensional (2D) hard-core Bose-Hubbard model. The 2D arrays feature site-selective, simultaneous control and readout of all qubits. We highlight several recent experimental demonstrations using these arrays, including quantum random walks, Anderson and Wannier-Stark localization [1], the crossover from area-law to volume-law entanglement [2], the realization of synthetic electromagnetic fields throughout the array [3], and studies of flat-band physics in rhombic lattices [4].[1] npj Quantum Information 8, 35 (2022) | arXiv:2107.05035 (2021)[2] Nature 629, 561-566 (2024) | arXiv:2306.02571 (2023)[3] Nature Physics 20, 1881-1887 (2024) | arXiv:2405.00873 (2024)[4] Physical Review X 15, 021091 (2025) | arXiv:2410.07878 (2024)",
@@ -3535,7 +3625,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.542049-05:00",
+        "scraped_at": "2026-11-29T09:32:49.878497-05:00",
         "original_source": "NYU Physics",
         "speaker": "Soft Condensed Matter Seminars",
         "institution": "December 16, 2026 Wednesday 2:00 PM+Hybrid: 726 Bdwy, 871 and Zoom(csmr)Derek FrydelStochastic Dualities in Active MatterFirst-passage processes and stationary states are traditionally regarded as distinct aspects of stochastic dynamics, governed by the backward and forward evolution equations, respectively. In this seminar, I will discuss how the backward equation can be reinterpreted as the forward equation of a dual stochastic process. This introduces a dual system whose stationary observables can be directly related to first-passage quantities of the original system.I will first discuss the application of this duality formalism to active matter under wall confinement. Using the duality relation, I will show how dynamic adsorption of active particles at confining walls directly encodes splitting probabilities, revealing dynamic adsorption and first-passage properties as complementary manifestations of directional persistence.In the second part of the talk, I will shift from boundary confinement to bulk transport by applying the same duality formalism to effective diffusion in periodic force fields. I will show how the effective diffusion coefficient can be expressed entirely in terms of stationary distributions of the physical and dual systems, providing a new perspective on transport in periodic nonequilibrium systems.",
@@ -3576,7 +3666,7 @@
           "name": "NYU Physics Department",
           "type": "organizer"
         },
-        "scraped_at": "2026-11-22T08:56:13.542584-05:00",
+        "scraped_at": "2026-11-29T09:32:49.879358-05:00",
         "original_source": "NYU Physics",
         "speaker": "Other Center for Cosmology and Particle Physics Events",
         "institution": "February 12, 2027 Friday 1:30 PM+726Broadway, 940, CCPP Seminar(ccpp)Special SeminarDan HooperUniversity of Wisconsin-MadisonPACMAN TBA",
@@ -3594,23 +3684,6 @@
             "url": "http://physics.nyu.edu/events.html?EventsPage=ccpp"
           }
         ]
-      }
-    },
-    {
-      "id": "evt_fordham_calendar_a65a6850db",
-      "name": "Exhibit: “Oy\\, Joy! Can We Talk About (Jewish) Joy?”",
-      "description": "“Oy, Joy! Can We Talk About (Jewish) Joy?” explores themes of",
-      "start_date": "2026-10-15T09:00:00-04:00",
-      "end_date": "2027-02-25T09:00:00-05:00",
-      "source": "fordham",
-      "source_group": "fordham",
-      "metadata": {
-        "source_url": "https://now.fordham.edu/event/exhibit-oy-joy-can-we-talk-about-jewish-j",
-        "source_name": "Fordham University",
-        "venue": {
-          "name": "Henry S. Miller Judaica Research Room\\, Fourth Floor\\, Walsh Famil",
-          "type": "Offline"
-        }
       }
     },
     {
@@ -3648,35 +3721,18 @@
       }
     },
     {
-      "id": "evt_nyu_api_7f59994080",
-      "name": "National Theatre Live Screening: Golden Boy",
-      "description": "$18*- NYU Students $28*-NYU Faculty/Staff/Alumni $33* Full Price *Save $3 by buying in person at the NYU Box Office A screening of the London Production. Josh O’Connor (The Crown; Challengers) leads the cast in this searing revival of Clifford Odets’ knockout American classic.",
-      "start_date": "2026-11-22T20:00:00-05:00",
-      "end_date": "2026-11-22T20:00:00-05:00",
-      "source": "nyu",
-      "source_group": "nyu",
+      "id": "evt_fordham_calendar_a65a6850db",
+      "name": "Exhibit: “Oy\\, Joy! Can We Talk About (Jewish) Joy?”",
+      "description": "“Oy, Joy! Can We Talk About (Jewish) Joy?” explores themes of",
+      "start_date": "2026-10-15T09:00:00-04:00",
+      "end_date": "2027-02-25T09:00:00-05:00",
+      "source": "fordham",
+      "source_group": "fordham",
       "metadata": {
-        "source_url": "https://events.nyu.edu/live/event/event/404450-national-theatre-live-screening-golden-boy",
-        "source_name": "New York University",
+        "source_url": "https://now.fordham.edu/event/exhibit-oy-joy-can-we-talk-about-jewish-j",
+        "source_name": "Fordham University",
         "venue": {
-          "name": "Skirball Center for the Performing Arts",
-          "type": "Offline"
-        }
-      }
-    },
-    {
-      "id": "evt_nyu_api_808c943f61",
-      "name": "Unveiling the Uncomfortable: Gender-Based Violence in Museum Collections",
-      "description": "Join us for an insightful panel discussion exploring how gender-based violence has been depicted throughout art history and how museums navigate these sensitive topics today, also reflecting upon the role of the spectator. The presentation will be followed by an interactive discussion moderated by the Acton Collection Manager, Francesca Baldry. Together, we will engage the audience and delve into the critical role museums play in contextualizing controversial artworks for modern viewers. Light refreshments will follow",
-      "start_date": "2026-11-23T17:00:00-05:00",
-      "end_date": "2026-11-23T17:00:00-05:00",
-      "source": "nyu",
-      "source_group": "nyu",
-      "metadata": {
-        "source_url": "https://events.nyu.edu/live/event/event/411898-unveiling-the-uncomfortable-gender-based-violence",
-        "source_name": "New York University",
-        "venue": {
-          "name": "NYU Florence - Villa Sassetti",
+          "name": "Henry S. Miller Judaica Research Room\\, Fourth Floor\\, Walsh Famil",
           "type": "Offline"
         }
       }
@@ -3728,6 +3784,23 @@
         "source_name": "New York University",
         "venue": {
           "name": "Silver Center for Arts and Science",
+          "type": "Offline"
+        }
+      }
+    },
+    {
+      "id": "evt_nyu_api_a5f6130dab",
+      "name": "2026 Day With(out) Art Talk: HIV/AIDS and Disability Justice",
+      "description": "",
+      "start_date": "2026-12-03T17:30:00-05:00",
+      "end_date": "2026-12-03T17:30:00-05:00",
+      "source": "nyu",
+      "source_group": "nyu",
+      "metadata": {
+        "source_url": "https://disabilitystudies.nyu.edu/event/2026-day-without-art/",
+        "source_name": "New York University",
+        "venue": {
+          "name": "Zoom",
           "type": "Offline"
         }
       }
@@ -3813,23 +3886,6 @@
         "source_name": "New York University",
         "venue": {
           "name": "Skirball Center for the Performing Arts",
-          "type": "Offline"
-        }
-      }
-    },
-    {
-      "id": "evt_nyu_api_f3bb94bd6c",
-      "name": "Taxing the Empty Penthouse? A Roundtable on New York’s Pied-à-Terre Tax",
-      "description": "",
-      "start_date": "2026-12-08T22:30:00-05:00",
-      "end_date": "2026-12-08T22:30:00-05:00",
-      "source": "nyu",
-      "source_group": "nyu",
-      "metadata": {
-        "source_url": "https://events.nyu.edu/live/event/event/412892-taxing-the-empty-penthouse-a-roundtable-on-new",
-        "source_name": "New York University",
-        "venue": {
-          "name": "Faculty Seminar Room Combined, 364, 105 East 17th Street",
           "type": "Offline"
         }
       }
@@ -4056,40 +4112,6 @@
       }
     },
     {
-      "id": "evt_nyu_education_5e4556e9a2",
-      "name": "Higher Education and Student Affairs Online Info Session",
-      "description": "This session will provide key information about the Higher Education and Student Affairs Program. Join us!\n\nTime\n12:30 pm - 1:30 pm ET\n\n\n\n\n\nFormat\n\nOnline Event",
-      "start_date": "",
-      "end_date": "",
-      "source": "nyu",
-      "source_group": "nyu_education",
-      "metadata": {
-        "source_url": "https://steinhardt.nyu.edu/events",
-        "source_name": "NYU Steinhardt School of Education",
-        "venue": {
-          "name": "NYU Steinhardt",
-          "type": "Offline"
-        }
-      }
-    },
-    {
-      "id": "evt_nyu_education_960a6fdedb",
-      "name": "Music Education Graduate Programs Online Info Session",
-      "description": "Join us for NYU Steinhardt’s Music Education Graduate Programs Online Info Session!\n\nTime\n5 pm - 6 pm ET\n\n\n\n\n\nFormat\n\nOnline Event",
-      "start_date": "",
-      "end_date": "",
-      "source": "nyu",
-      "source_group": "nyu_education",
-      "metadata": {
-        "source_url": "https://steinhardt.nyu.edu/events",
-        "source_name": "NYU Steinhardt School of Education",
-        "venue": {
-          "name": "NYU Steinhardt",
-          "type": "Offline"
-        }
-      }
-    },
-    {
       "id": "evt_nyu_education_2d016e9669",
       "name": "IES-PIRT Proseminar Series: Dr. Mary Helen Immordino-Yang",
       "description": "Dr. Mary Helen Immordino-Yang (University of Vermont) will give a presentation as part of the IES-PIRT proseminar series.\n\nTime\n12 pm - 1:20 pm ET\n\n\n\n\n\nFormat\n\nIn-Person Event",
@@ -4124,104 +4146,104 @@
       }
     },
     {
-      "id": "46bf3063a0fcd669c38669eee7a719dd",
-      "name": "Class of 2027 Group Photo",
-      "description": "Event at Student Union, 200 Willoughby Ave, Brooklyn, NY 11205",
+      "id": "evt_nyu_education_5b276044d0",
+      "name": "Visiting Artist Lecture: Marc Dennis",
+      "description": "Marc Dennis (born Danvers, MA, 1974) is an American artist known for his super realistic paintings that merge Old Master traditions with contemporary culture.\n\nTime\n5:30 pm - 6:30 pm ET\n\n\n\n\n\nFormat\n\nIn-Person Event",
+      "start_date": "",
+      "end_date": "",
+      "source": "nyu",
+      "source_group": "nyu_education",
+      "metadata": {
+        "source_url": "https://steinhardt.nyu.edu/events",
+        "source_name": "NYU Steinhardt School of Education",
+        "venue": {
+          "name": "NYU Steinhardt",
+          "type": "Offline"
+        }
+      }
+    },
+    {
+      "id": "8db02ae048652705da164a70427c8557",
+      "name": "Like everything alive that we try to hold forever",
+      "description": "Event at Pratt Manhattan Gallery, 144 West 14th Street New York, NY 10011",
+      "start_date": "2026-09-25T09:00:00-04:00",
+      "end_date": "2026-12-19T23:59:00-05:00",
+      "location_id": "pratt_institute",
+      "community_id": "pratt_institute",
+      "category": "academic",
+      "url": "https://www.pratt.edu/events/like-everything-alive-that-we-try-to-hold-forever/",
+      "metadata": {
+        "source": "pratt_institute",
+        "source_group": "Pratt",
+        "scraped_at": "2026-11-29T09:32:58.875633-05:00",
+        "extraction_method": "teaser"
+      }
+    },
+    {
+      "id": "d48d7fd2bbee77b9f6b269da6d2792e9",
+      "name": "Made in NYC at Union Square Holiday Market",
+      "description": "Event at Union Square Holiday Market",
+      "start_date": "2026-11-12T09:00:00-05:00",
+      "end_date": "2026-12-24T23:59:00-05:00",
+      "location_id": "pratt_institute",
+      "community_id": "pratt_institute",
+      "category": "academic",
+      "url": "https://www.pratt.edu/events/made-in-nyc-at-union-square-holiday-market/",
+      "metadata": {
+        "source": "pratt_institute",
+        "source_group": "Pratt",
+        "scraped_at": "2026-11-29T09:32:58.875865-05:00",
+        "extraction_method": "teaser"
+      }
+    },
+    {
+      "id": "de8f70b1734d2571cb01b5ea848a33e6",
+      "name": "Class of 2027 Graduation Kick-Off",
+      "description": "Event at Student Union, Brooklyn Campus, 200 Willoughby Avenue Brooklyn, NY 11205",
       "start_date": "2026-11-20T09:00:00-05:00",
-      "end_date": "2026-11-20T13:00:00-05:00",
+      "end_date": "2026-12-05T23:59:00-05:00",
       "location_id": "pratt_institute",
       "community_id": "pratt_institute",
       "category": "academic",
-      "url": "https://www.pratt.edu/events/class-of-2027-group-photo/",
+      "url": "https://www.pratt.edu/events/class-of-2027-graduation-kick-off/",
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.588285-05:00",
+        "scraped_at": "2026-11-29T09:32:58.877470-05:00",
         "extraction_method": "teaser"
       }
     },
     {
-      "id": "07b26d0722ef1723d74ba407bd567463",
-      "name": "LAND BACK as Indigenous Theory and Activist Practices",
-      "description": "Event at Higgins Hall, HHN 304, 61 St. James Place, Brooklyn 11238",
-      "start_date": "2026-11-20T09:00:00-05:00",
-      "end_date": "2026-11-20T14:00:00-05:00",
+      "id": "e35b69960ddfbad00c2e420dd2ef52b2",
+      "name": "Mindfulness Collaboration",
+      "description": "Event at Main 004, The Common Ground, 200 Willoughby Avenue Brooklyn, NY 11205",
+      "start_date": "2026-10-05T09:00:00-04:00",
+      "end_date": "2026-12-07T23:59:00-05:00",
       "location_id": "pratt_institute",
       "community_id": "pratt_institute",
       "category": "academic",
-      "url": "https://www.pratt.edu/events/land-back-as-indigenous-theory-and-activist-practices/",
+      "url": "https://www.pratt.edu/events/mindfulness-collaboration/",
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.588436-05:00",
+        "scraped_at": "2026-11-29T09:32:58.877668-05:00",
         "extraction_method": "teaser"
       }
     },
     {
-      "id": "ad697c5836d3f9c50491bb830970e34f",
-      "name": "Managing Mass Timber: From Forest to Future",
-      "description": "Event at Higgins Hall Leo J. Kuhn Lobby, 61 St. James Place, Brooklyn 11238",
-      "start_date": "2026-11-16T09:00:00-05:00",
-      "end_date": "2026-11-20T23:59:00-05:00",
+      "id": "ac414ad79313ee0636ff436c90466f56",
+      "name": "Clothing Drive at Student Union",
+      "description": "Event at Student Union Front Desk or ARC Front Desk, 200 Willoughby Ave, Brooklyn, NY 11205",
+      "start_date": "2026-11-12T09:00:00-05:00",
+      "end_date": "2026-12-20T23:59:00-05:00",
       "location_id": "pratt_institute",
       "community_id": "pratt_institute",
       "category": "academic",
-      "url": "https://www.pratt.edu/events/managing-mass-timber-from-forest-to-future-exhibition-and-lecture/",
+      "url": "https://www.pratt.edu/events/clothing-drive-at-student-union/",
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.588726-05:00",
-        "extraction_method": "teaser"
-      }
-    },
-    {
-      "id": "6ad363fa258145c893ca27ef4a76d17e",
-      "name": "The Unbearable Heaviness of the Light Frame Exhibition",
-      "description": "Event at Higgins Hall, Siegel Gallery, 61 St. James Place, Brooklyn 11238",
-      "start_date": "2026-10-27T09:00:00-04:00",
-      "end_date": "2026-11-21T23:59:00-05:00",
-      "location_id": "pratt_institute",
-      "community_id": "pratt_institute",
-      "category": "academic",
-      "url": "https://www.pratt.edu/events/the-unbearable-heaviness-of-the-light-frame-exhibition/",
-      "metadata": {
-        "source": "pratt_institute",
-        "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.588854-05:00",
-        "extraction_method": "teaser"
-      }
-    },
-    {
-      "id": "17330b429ad9f1695262872a44ae5b09",
-      "name": "Interior Design MFA Portfolio & Application Information Session",
-      "description": "Event at Online",
-      "start_date": "2026-11-20T09:00:00-05:00",
-      "end_date": "2026-11-20T10:30:00-05:00",
-      "location_id": "pratt_institute",
-      "community_id": "pratt_institute",
-      "category": "academic",
-      "url": "https://www.pratt.edu/events/interior-design-mfa-portfolio-application-information-session/",
-      "metadata": {
-        "source": "pratt_institute",
-        "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590042-05:00",
-        "extraction_method": "teaser"
-      }
-    },
-    {
-      "id": "255e6097a67c34c8c34911f4d232ec0c",
-      "name": "Graduate Creative Arts Therapy Virtual Information Session",
-      "description": "Event at Online",
-      "start_date": "2026-11-20T09:00:00-05:00",
-      "end_date": "2026-11-20T13:00:00-05:00",
-      "location_id": "pratt_institute",
-      "community_id": "pratt_institute",
-      "category": "academic",
-      "url": "https://www.pratt.edu/events/graduate-creative-arts-therapy-virtual-information-session-4/",
-      "metadata": {
-        "source": "pratt_institute",
-        "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590159-05:00",
+        "scraped_at": "2026-11-29T09:32:58.877860-05:00",
         "extraction_method": "teaser"
       }
     },
@@ -4238,14 +4260,14 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590584-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878404-05:00",
         "extraction_method": "header"
       }
     },
     {
       "id": "253024d5495f17f747be5945eec1379e",
       "name": "Today at Pratt",
-      "description": "Event at Pratt Institute. \nToday at Pratt\n\n\n\n\n\n\n\n          Interior Design MFA Portfolio & Application Information Session\n        \n\n\n\n\n\nNovember 20, 2026\n9:30 AM – 10:30 AM\n\n\nOnline\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n          Graduate Creative A...",
+      "description": "Event at Pratt Institute. \nToday at Pratt\n\n\n\n\n\n\n\n          Class of 2027 Graduation Kick-Off\n        \n\n\n\n\n\nNovember 20 – December 5, 2026\n11:30 AM – 2:00 PM\n\n\nStudent Union, Brooklyn Campus, 200 Willoughby Avenue Brooklyn, NY ...",
       "start_date": null,
       "end_date": null,
       "location_id": "pratt_institute",
@@ -4255,14 +4277,14 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590640-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878469-05:00",
         "extraction_method": "header"
       }
     },
     {
       "id": "da309ad5d95783831800b75842692b92",
       "name": "Calendar",
-      "description": "Event at Pratt Institute. \n\n\nEvents\n\n\n\nToday at Pratt\n\n\n\n\n\n\n\n          Interior Design MFA Portfolio & Application Information Session\n        \n\n\n\n\n\nNovember 20, 2026\n9:30 AM – 10:30 AM\n\n\nOnline\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n          Graduat...",
+      "description": "Event at Pratt Institute. \n\n\nEvents\n\n\n\nToday at Pratt\n\n\n\n\n\n\n\n          Class of 2027 Graduation Kick-Off\n        \n\n\n\n\n\nNovember 20 – December 5, 2026\n11:30 AM – 2:00 PM\n\n\nStudent Union, Brooklyn Campus, 200 Willoughby Avenue B...",
       "start_date": null,
       "end_date": null,
       "location_id": "pratt_institute",
@@ -4272,7 +4294,7 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590756-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878609-05:00",
         "extraction_method": "header"
       }
     },
@@ -4289,7 +4311,7 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590774-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878634-05:00",
         "extraction_method": "header"
       }
     },
@@ -4306,7 +4328,7 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590794-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878661-05:00",
         "extraction_method": "header"
       }
     },
@@ -4323,7 +4345,7 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.590809-05:00",
+        "scraped_at": "2026-11-29T09:32:58.878685-05:00",
         "extraction_method": "header"
       }
     },
@@ -4340,7 +4362,7 @@
       "metadata": {
         "source": "pratt_institute",
         "source_group": "Pratt",
-        "scraped_at": "2026-11-22T08:56:21.593574-05:00",
+        "scraped_at": "2026-11-29T09:32:58.881836-05:00",
         "extraction_method": "container"
       }
     },
@@ -4389,9 +4411,9 @@
       "start_date": "2026-12-03T17:30:00-05:00",
       "end_date": "2026-12-03T19:30:00-05:00",
       "category": [
-        "ARCHAEOLOGY",
         "ARTS",
-        "HISTORY"
+        "HISTORY",
+        "ARCHAEOLOGY"
       ],
       "source": "isaw",
       "source_group": "NYU",
@@ -4445,544 +4467,6 @@
           "speaker": "James Osborne",
           "subtitle": "Great King Hartapu and the Türkmen-Karahöyük Archaeological Project",
           "rsvp_required": true
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_93b18dfe",
-      "name": "Columbia UnTapped: Jammin' (Show #2 - 11/22 - 6PM)",
-      "type": "Performance",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Columbia UnTapped&amp;rsquo;s annual tap showcase,&amp;nbsp;&lt;em&gt;Jammin&amp;rsquo;,&amp;nbsp;&lt;/em&gt;&amp;nbsp;spotlights incredible talent from across Columbia and Barnard&amp;rsquo;s campuses. Experience the artistry, energy, and dedication of UnTapped&amp;rsquo;s members as they bring rhythm, creativity, and a whole lot of personality to the stage.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;This performance contains flashing lights, strobe effects, and loud noises that may affect individuals who are sensitive to light/noise or have a history of photosensitive conditions.&lt;/em&gt;&lt;/p&gt;",
-      "start_date": "2026-11-22T23:00:00-05:00",
-      "end_date": "2026-11-23T00:30:00-05:00",
-      "category": [
-        "ARTS",
-        "TECH",
-        "HUMANITIES",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a18192d4-01a1-835cb728-00004f01events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Lerner Hall, 2920 Broadway, New York, NY 10027\tBlackbox Theater",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "UnTapped",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "UnTapped",
-          "tags": [
-            "org/untap",
-            "Morningside",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Music",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Performance",
-            "Graduate Students",
-            "Trainees",
-            "Concert",
-            "Arts"
-          ],
-          "audience": [
-            "Category",
-            "Music",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Performance",
-            "Graduate Students",
-            "Trainees",
-            "Concert",
-            "Arts"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_bb2764c7",
-      "name": "BPE Seminar with Shannon Klotsko",
-      "type": "Seminar",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Biology and Paleo Environment Weekly Seminar Series - Abstract and Title to come&lt;/p&gt;",
-      "start_date": "2026-11-23T16:00:00-05:00",
-      "end_date": "2026-11-23T17:00:00-05:00",
-      "category": [
-        "ARTS",
-        "TECH",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a15339a7-01a1-547a4ae1-00003ccfevents%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Gary C. Comer Geochemistry Building, 61 Route 9W, Palisades, NY 10964\tSeminar Room",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "Biology and Paleo Environment Seminars",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Biology and Paleo Environment Seminars",
-          "tags": [
-            "org/CCS",
-            "org/climateOOR",
-            "org/BPE",
-            "Lamont-Doherty Earth Observatory",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Seminar",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Research",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/LDEO"
-          ],
-          "audience": [
-            "Category",
-            "Seminar",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Research",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/LDEO"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_2ea8f65e",
-      "name": "Napoleon's Closet: The Emperor, the Priest, and the Men Who Invented",
-      "type": "Academic",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;How do clothes make a man? Margaret Waller&amp;rsquo;s talk will draw on her book, &lt;em&gt;Napoleon&amp;rsquo;s Closet,&lt;/em&gt; which explores the paradoxes of modern male power as a matter of attire in the lives of two &amp;ldquo;emperors&amp;quot; before and after the French Revolution. Napoleon Bonaparte, the Corsican upstart, crowned himself emperor of the French. His equally unlikely contemporary, Pierre Joseph Antoine Leboux La M&amp;eacute;sang&amp;egrave;re, a defrocked priest, invented the &amp;ldquo;women&amp;rsquo;s&amp;rdquo; fashion press and made it his empire. After the French Revolution, the two men helped redefine male power dressing as a matter of dressing up, dressing down, and closeting. Together, their stories illuminate how uniformity, misogyny, and homophobia shaped recognizably modern notions of normative masculinity, queerness, and &amp;ldquo;the closet.&amp;rdquo;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Margaret Waller&lt;/strong&gt; is Professor Emerita of French at Pomona College and author of &lt;em&gt;The Male Malady: Fictions of Impotence in the French Romantic Nove&lt;/em&gt;l. Her newest book is &lt;em&gt;Napoleon&amp;rsquo;s Closet: The Emperor, the Priest, and the Men Who Invented Modern Fashion&lt;/em&gt; (Columbia University Press).&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Anne Higonnet&lt;/strong&gt; is Barbara Novak Professor of Art History at Barnard College.&amp;nbsp;Her most recent books include &lt;em&gt;Liberty, Equality, Fashion; the Women Who Styled the French Revolution &lt;/em&gt;(Norton &amp;amp; Co., 2024); &lt;em&gt;A Museum of One&amp;#39;s Own; Private Collecting, Public Gift &lt;/em&gt;(Periscope Publishing, 2009); and &lt;em&gt;Lewis Carroll&lt;/em&gt; (Phaidon, 2008). Most recently, she directed a website about the world&amp;rsquo;s rarest and most radical fashion plates: &lt;a href=\"https://stylerevolution.github.io/\"&gt;https://stylerevolution.github.io/&lt;/a&gt;.&lt;/p&gt;",
-      "start_date": "2026-11-23T23:00:00-05:00",
-      "end_date": "2026-11-24T00:00:00-05:00",
-      "category": [
-        "ARTS",
-        "EDUCATION",
-        "SCIENCE",
-        "TECH",
-        "HUMANITIES"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a11a8f2f-01a1-1c755550-00006f50events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Buell Hall, 515 W. 116 St., New York, NY 10027\tEast Gallery",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "Maison Francaise",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Maison Francaise",
-          "tags": [
-            "Morningside",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Panel",
-            "Postdocs",
-            "Prospective Students",
-            "Discussion",
-            "Graduate Students",
-            "org/maison",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "Humanities",
-            "Arts"
-          ],
-          "audience": [
-            "Category",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Panel",
-            "Postdocs",
-            "Prospective Students",
-            "Discussion",
-            "Graduate Students",
-            "org/maison",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "Humanities",
-            "Arts"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_007178fd",
-      "name": "The Columbia Colloquium: Wonder",
-      "type": "Seminar",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;&lt;strong&gt;Wonder: The Universe, Discovery, and the Pursuit of Knowledge&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;A conversation with&lt;br /&gt;\n&lt;br /&gt;\n&lt;strong&gt;&lt;a href=\"https://president.columbia.edu/content/about-president-jennifer-l-mnookin\" target=\"_blank\"&gt;Jennifer L. Mnookin&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;\nPresident,&amp;nbsp;Columbia University in the City of New York&lt;/p&gt;\n&lt;p&gt;and&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://music.columbia.edu/bios/marcos-balter\"&gt;&lt;strong&gt;Marcos Balter&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nFritz Reiner Professor of Musical Composition&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;a href=\"https://biology.columbia.edu/content/martin-chalfie\" target=\"_blank\"&gt;Martin Chalfie&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;\nUniversity Professor&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;a href=\"https://www.physics.columbia.edu/content/kerstin-m-perez\"&gt;Kerstin Perez&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;\nLavine Family Associate Professor of the Natural Sciences in the Department of Physics&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://zuckermaninstitute.columbia.edu/daphna-shohamy-phd\" target=\"_blank\"&gt;&lt;strong&gt;Daphna Shohamy&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nKavli Professor of Brain Science; Director and Chief Executive Officer of Columbia&amp;#39;s Zuckerman Institute; Co-Director of Columbia&amp;#39;s Kavli Institute for Brain Science&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://www.biochem.cuimc.columbia.edu/profile/samuel-sternberg-phd\" target=\"_blank\"&gt;&lt;strong&gt;Samuel Sternberg&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nProfessor of Biochemistry and Molecular Biophysics&lt;br /&gt;\n&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;a href=\"https://rebrand.ly/ColumbiaColloquium\" target=\"_blank\"&gt;The Columbia Colloquium&lt;/a&gt;&amp;nbsp;&lt;/strong&gt;is&amp;nbsp;an interdisciplinary conversation series led by President Jennifer L. Mnookin and some of Columbia University&amp;rsquo;s remarkable faculty members, showcasing Columbia scholarship and addressing big questions that Columbia and universities more broadly face.&lt;br /&gt;\n&lt;br /&gt;\nIn this event, our faculty will explore wonder&amp;mdash;inspiration, curiosity, and the drivers of the pursuit of knowledge and discovery.&amp;nbsp;You can view our inaugural Columbia Colloquium &lt;a href=\"https://president.columbia.edu/content/columbia-colloquium#text-20122\" target=\"_blank\"&gt;here&lt;/a&gt;.&lt;br /&gt;\n&lt;br /&gt;\nAdvanced registration is required for in-person attendance. Following the program, we invite you to a brief reception with light refreshments.&lt;/p&gt;\n&lt;p&gt;&lt;br /&gt;\n&lt;strong&gt;&lt;a href=\"https://rebrand.ly/ColumbiaColloquium_Wonder\" target=\"_blank\"&gt;REGISTER HERE&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;",
-      "start_date": "2026-11-23T23:30:00-05:00",
-      "end_date": "2026-11-24T00:30:00-05:00",
-      "category": [
-        "EDUCATION",
-        "HUMANITIES"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a186b96c-01a1-87d5d5bc-00002204events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "The Forum at Columbia University, 601 W. 125th St., New York, NY 10027\tAuditorium",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "University Programs",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "University Programs",
-          "tags": [
-            "org/forum",
-            "org/CCS",
-            "Manhattanville",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Panel",
-            "org/universityprograms",
-            "Postdocs",
-            "Discussion",
-            "Graduate Students",
-            "org/cu_alumni_association",
-            "org/cumc",
-            "Other"
-          ],
-          "audience": [
-            "Category",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Panel",
-            "org/universityprograms",
-            "Postdocs",
-            "Discussion",
-            "Graduate Students",
-            "org/cu_alumni_association",
-            "org/cumc",
-            "Other"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_829b099b",
-      "name": "Fort Washington Green Market",
-      "type": "Academic",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Celebrate the 50th anniversary of Greenmarket! Keeping farmers farming since 1976!&lt;/p&gt;\n&lt;p&gt;Buy fresh, locally grown vegetables, fruits, and more every Tuesday from 8:00AM to 4:00PM at Haven Plaza through December 15.&lt;/p&gt;",
-      "start_date": "2026-11-24T13:00:00-05:00",
-      "end_date": "2026-11-24T21:00:00-05:00",
-      "category": [
-        "HEALTH",
-        "TECH",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-9e2583e6-019e-27746a10-00005061events%40columbia.edu&recurrenceId=20261124T130000Z",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Haven Plaza, Haven Avenue between Fort Washington Avenue and 169th Street\t",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "Haven Plaza",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Haven Plaza",
-          "tags": [
-            "org/HavenPlaza",
-            "org/Neurosurgery",
-            "org/nursing",
-            "org/CUIMCHRWP",
-            "org/OACP",
-            "Medical Center",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/cumc_hr",
-            "org/CUMCGovComAff",
-            "org/DentalMedicine",
-            "org/cumc",
-            "Other"
-          ],
-          "audience": [
-            "Category",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/cumc_hr",
-            "org/CUMCGovComAff",
-            "org/DentalMedicine",
-            "org/cumc",
-            "Other"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_9fe20ea4",
-      "name": "TISSUE TALKS: Weekly Webinar Series hosted by Dr. Gordana Vunjak-Nov",
-      "type": "Academic",
-      "location_id": "loc_virtual",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Join the conversation at&amp;nbsp;Tissue Talks! Dr. Gordana Vunjak-Novakovic and the Laboratory for Stem Cells and Tissue Engineering host this highly acclaimed weekly webinar series.&lt;/p&gt;\n&lt;p&gt;Join us every Wednesday at 3 pm to hear from leading experts from around the world as they share the latest breakthroughs in tissue engineering, offering exclusive insights into cutting-edge research and innovations.&lt;/p&gt;",
-      "start_date": "2026-11-25T20:00:00-05:00",
-      "end_date": "2026-11-25T21:00:00-05:00",
-      "category": [
-        "HEALTH",
-        "TECH",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a19b89c9-01a1-9cceff74-00002dbaevents%40columbia.edu&recurrenceId=20261125T200000Z",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Online Event",
-          "type": "virtual"
-        },
-        "organizer": {
-          "name": "SEAS - Biomedical Engineering",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "SEAS - Biomedical Engineering",
-          "tags": [
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Seminar",
-            "Online",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "org/seas_bme",
-            "Postdocs",
-            "Prospective Students",
-            "Healthcare",
-            "Graduate Students",
-            "Trainees",
-            "org/cumc",
-            "Engineering"
-          ],
-          "audience": [
-            "Category",
-            "Seminar",
-            "Online",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "org/seas_bme",
-            "Postdocs",
-            "Prospective Students",
-            "Healthcare",
-            "Graduate Students",
-            "Trainees",
-            "org/cumc",
-            "Engineering"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_4fcd4c2e",
-      "name": "ISHR Fall Film Series",
-      "type": "Academic",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Join us for ISHR&amp;#39;s human rights film series featuring thought-provoking films and documentaries. Open to all Columbia affiliates.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Film line up:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;September 23: Hotel Rwanda&lt;/li&gt;\n&lt;li&gt;September 30: Dear Mandela&lt;/li&gt;\n&lt;li&gt;October 7: Angry Inuk&lt;/li&gt;\n&lt;li&gt;October 14: Enemies of the People&lt;/li&gt;\n&lt;li&gt;October 21: Death and the Maiden&lt;/li&gt;\n&lt;li&gt;October 28: Finding Dawn&lt;/li&gt;\n&lt;li&gt;November 4: The Act of Killing&lt;/li&gt;\n&lt;li&gt;November 11: Lakota Nation vs. United States&lt;/li&gt;\n&lt;li&gt;November 18: The Pearl Button&lt;/li&gt;\n&lt;li&gt;November 25: Nostalgia for the Light&lt;/li&gt;\n&lt;li&gt;December 2: Sugarcane&lt;/li&gt;\n&lt;/ul&gt;",
-      "start_date": "2026-11-26T00:10:00-05:00",
-      "end_date": "2026-11-26T02:00:00-05:00",
-      "category": [
-        "ARTS",
-        "SCIENCE",
-        "SOCIAL",
-        "TECH",
-        "HUMANITIES",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a0c82d20-01a0-cb50f2fc-00000caeevents%40columbia.edu&recurrenceId=20261126T001000Z",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Schermerhorn Hall, 1198 Amsterdam Ave., New York, NY 10027\t501",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "Institute for the Study of Human Rights (ISHR)",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Institute for the Study of Human Rights (ISHR)",
-          "tags": [
-            "International and Public Affairs",
-            "Morningside",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Film",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Social Justice",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/ishr",
-            "Political Science"
-          ],
-          "audience": [
-            "Category",
-            "Film",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Social Justice",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "org/ishr",
-            "Political Science"
-          ]
         }
       }
     },
@@ -5307,7 +4791,7 @@
       "type": "Seminar",
       "location_id": "loc_columbia_main",
       "community_id": "com_columbia_general",
-      "description": "&lt;h2&gt;2nd Annual Judson Wolfe Excellence in Teaching Lecture&lt;/h2&gt;\n&lt;h1&gt;Public Health: Telling Our Story&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Gina Wingood, ScD, MPH&lt;/strong&gt;&lt;br /&gt;\nSidney and Helaine &lt;a href=\"https://www.publichealth.columbia.edu/research/centers/lerner-center-public-health-promotion\" target=\"_blank\"&gt;Lerner Professor of Public Health Promotion&lt;/a&gt; (in Sociomedical Sciences)&lt;/p&gt;\n&lt;p&gt;Join the Office of Education in&amp;nbsp;celebrating our extraordinary faculty, connecting our community.&amp;nbsp;This interactive session will highlight the need for a more effective &amp;ldquo;story&amp;rdquo; that communicates the work of public health and its many benefits for our shared world. Illlustraing how better storytelling can transform data into human understanding, we will highlight innovations in communication, develop our own public health stories ideas, and explore how to engage community partners in authoring ands sharing their public health narratives.&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;This event is sponsored by the Office of Education, Columbia University Mailman School of Public Health.&lt;/p&gt;\n&lt;h2&gt;Registration Information:&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;All are welcome, advanced registration is required for people who do not have an active CUID.&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;To register, click on the button below.&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;",
+      "description": "&lt;h2&gt;2nd Annual Judson Wolfe Excellence in Teaching Lecture&lt;/h2&gt;\n&lt;h1&gt;Public Health: Telling Our Story&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Gina Wingood, ScD, MPH&lt;/strong&gt;&lt;br /&gt;\nSidney and Helaine &lt;a href=\"https://www.publichealth.columbia.edu/research/centers/lerner-center-public-health-promotion\" target=\"_blank\"&gt;Lerner Professor of Public Health Promotion&lt;/a&gt; (in Sociomedical Sciences)&lt;/p&gt;\n&lt;p&gt;Join the Office of Education in&amp;nbsp;celebrating our extraordinary faculty, connecting our community.&amp;nbsp;This interactive session will highlight the need for a more effective &amp;ldquo;story&amp;rdquo; that communicates the work of public health and its many benefits for our shared world. Illustrating how better storytelling can transform data into human understanding, we will highlight innovations in communication, develop our own public health stories ideas, and explore how to engage community partners in authoring ands sharing their public health narratives.&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;This event is sponsored by the Office of Education, Columbia University Mailman School of Public Health.&lt;/p&gt;\n&lt;h2&gt;Registration Information:&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;All are welcome, advanced registration is required for people who do not have an active CUID.&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;To register, click on the button below.&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;",
       "start_date": "2026-12-01T16:30:00-05:00",
       "end_date": "2026-12-01T18:00:00-05:00",
       "category": [
@@ -5331,6 +4815,7 @@
         "additional_info": {
           "department": "Public Health",
           "tags": [
+            "org/sociomed",
             "org/studed",
             "Medical Center",
             "Type",
@@ -5555,6 +5040,7 @@
             "Trainees",
             "org/cumc_hiccc",
             "Education",
+            "org/pathology",
             "org/cumc"
           ],
           "audience": [
@@ -5576,7 +5062,62 @@
             "Trainees",
             "org/cumc_hiccc",
             "Education",
+            "org/pathology",
             "org/cumc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_371a607b",
+      "name": "Chill Out * Warm Up",
+      "type": "Academic",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;This year&amp;#39;s Chill Out * Warm Up study break features many festive opportunities to step away from finals prep for some community and seasonal joy. All CUIMC students are welcome for this signature event! Take some time and tap into creativity and play. Join us for cookie decorating, warm drinks, card making, and more! All materials provided while supplies last; stay for as little or as long as you like&amp;mdash;no RSVP required!&lt;/p&gt;",
+      "start_date": "2026-12-01T22:00:00-05:00",
+      "end_date": "2026-12-02T00:00:00-05:00",
+      "category": [
+        "HEALTH",
+        "EDUCATION"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a207a590-01a2-0a71d240-00006281events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "50 Haven Ave., New York, NY 10032\tMain Lounge",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "CUIMC - Student Health on Haven",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "CUIMC - Student Health on Haven",
+          "tags": [
+            "org/SHH",
+            "Medical Center",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "Graduate Students",
+            "Wellness",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "Graduate Students",
+            "Wellness",
+            "Other"
           ]
         }
       }
@@ -5617,6 +5158,7 @@
           "tags": [
             "org/ethics",
             "org/nursingCHP",
+            "org/neighbors",
             "AI",
             "org/climateOOR",
             "org/WorldProjects",
@@ -5642,6 +5184,7 @@
             "Research",
             "Postdocs",
             "org/PublicHealth",
+            "org/ColumbiaCollege",
             "Government and Public Policy",
             "Prospective Students",
             "Teaching and Learning",
@@ -5651,6 +5194,7 @@
             "org/cu_alumni_association",
             "Communications / Media",
             "org/LDEO",
+            "org/pathology",
             "Political Science"
           ],
           "audience": [
@@ -5671,6 +5215,7 @@
             "Research",
             "Postdocs",
             "org/PublicHealth",
+            "org/ColumbiaCollege",
             "Government and Public Policy",
             "Prospective Students",
             "Teaching and Learning",
@@ -5680,6 +5225,7 @@
             "org/cu_alumni_association",
             "Communications / Media",
             "org/LDEO",
+            "org/pathology",
             "Political Science"
           ]
         }
@@ -5839,6 +5385,77 @@
             "Trainees",
             "Russia",
             "org/SIPA_HarrimanInstitute"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_35425a43",
+      "name": "The AI revolution is Only Beginning",
+      "type": "Academic",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;h1&gt;The AI revolution is Only Beginning&lt;br /&gt;\nDoug Burger, Microsoft Research&lt;/h1&gt;\n&lt;p&gt;Abstract:&lt;br /&gt;\nGenerative AI is more than a new workload for computer systems. It is reshaping every layer of computing at once, changing where systems research is headed, and opening the whole stack to rethinking.&lt;br /&gt;\n&lt;br /&gt;\nThis talk examines that shift through a five-layer AI stack: hardware infrastructure, serving infrastructure, models, agent harness, and applications, with security running through all five. As AI-generated content becomes harder to distinguish from reality, security and trust have become first-order design concerns throughout the stack. Long-held assumptions are being overturned: how computation is performed, how data moves, how efficiently models learn, and how reliably agents act.&lt;/p&gt;\n&lt;p&gt;&lt;br /&gt;\nBio:&lt;br /&gt;\nDoug Burger is a Technical Fellow and Corporate Vice President at Microsoft, serving as Managing Director of Microsoft Research&amp;rsquo;s worldwide core research labs. He oversees a global organization of over 700 researchers and engineers, steering Microsoft Research to generate strategic breakthroughs in artificial intelligence and computer science.&lt;br /&gt;\n&lt;br /&gt;\nDoug received his BS in Computer Science from Yale University (1991) and his MS/PhD in Computer Science from the University of Wisconsin-Madison (1993/1998). From 1998 to 2008 he was on the Computer Sciences faculty at the University of Texas at Austin, where he co-led a research lab that produced influential innovations in computer architecture.&amp;nbsp; He published his first paper on AI hardware acceleration in 2000.&amp;nbsp; Today, hundreds of millions of microprocessors worldwide contain technologies invented in his laboratory, including non-uniform cache architectures (NUCA caches), recognized by the 2026 ASPLOS Distinguished Paper Award.&amp;nbsp; At UT-Austin also he co-led the TRIPS project, a novel spatial dataflow architecture. That work was recognized by the 2024 ISCA Influential Paper Award for having significant influence on the field of computer architecture.&lt;br /&gt;\n&lt;br /&gt;\nDoug&amp;nbsp;hosts the Microsoft Research podcast series &amp;ldquo;The Shape of Things to Come,&amp;rdquo; exploring how AI is reshaping the future.&amp;nbsp; In addition to his managerial role, he is a prolific researcher and inventor; his research has been cited over 44,000 times, and he is a co-inventor on more than 100 U.S. Patents. For his early work, he received the 2006 ACM Maurice Wilkes Award and is a Fellow of both the ACM and the IEEE. In 2026 he was elected to the US National Academy of Engineering for accelerating cloud-scale computing and networking infrastructures with field-programmable systems.&lt;/p&gt;",
+      "start_date": "2026-12-02T16:40:00-05:00",
+      "end_date": "2026-12-02T17:40:00-05:00",
+      "category": [
+        "EDUCATION",
+        "SCIENCE",
+        "TECH"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a207aa4c-01a2-0a1b10b3-00005787events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Department of Computer Science, 500 W. 120th St., New York, New York 10027\t451",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "SEAS - Computer Science",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "SEAS - Computer Science",
+          "tags": [
+            "org/seas_compsci",
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Lecture",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Computer Science",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees"
+          ],
+          "audience": [
+            "Category",
+            "Lecture",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Computer Science",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees"
           ]
         }
       }
@@ -6020,6 +5637,7 @@
             "org/UniversityEvents",
             "org/universitylife",
             "Postdocs",
+            "org/ColumbiaCollege",
             "org/ColumbiaHealth",
             "Graduate Students",
             "Wellness",
@@ -6034,10 +5652,74 @@
             "org/UniversityEvents",
             "org/universitylife",
             "Postdocs",
+            "org/ColumbiaCollege",
             "org/ColumbiaHealth",
             "Graduate Students",
             "Wellness",
             "Education"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_5634844a",
+      "name": "The Columbia Colloquium: Being Human",
+      "type": "Seminar",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;&lt;strong&gt;Being Human: Consciousness, Creativity, and Culture&lt;/strong&gt;&lt;br /&gt;\n&lt;br /&gt;\nA conversation with&lt;br /&gt;\n&lt;br /&gt;\n&lt;strong&gt;&lt;a href=\"https://president.columbia.edu/content/about-president-jennifer-l-mnookin\" target=\"_blank\"&gt;Jennifer L. Mnookin&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;\nPresident, Columbia University in the City of New York&lt;br /&gt;\n&lt;br /&gt;\nand&lt;br /&gt;\n&lt;br /&gt;\n&lt;a href=\"https://afamstudies.columbia.edu/content/edwidge-danticat\"&gt;&lt;strong&gt;Edwidge Danticat&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nWun Tsun Tam Mellon Professor of the Humanities&lt;br /&gt;\n&lt;br /&gt;\n&lt;strong&gt;&lt;a href=\"https://www.me.columbia.edu/faculty/hod-lipson\"&gt;Hod Lipson&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;\nJames and Sally Scapa Professor of Innovation; Co-Director of the Maker Space Facility; Chair of the Department of Mechanical Engineering&lt;br /&gt;\n&lt;br /&gt;\n&lt;a href=\"https://french.columbia.edu/content/joanna-stalnaker\"&gt;&lt;strong&gt;Joanna Stalnaker&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nProfessor of French; Director of Undergraduate Studies in French&lt;br /&gt;\n&lt;br /&gt;\n&lt;a href=\"https://religion.columbia.edu/content/dominique-townsend\" target=\"_blank\"&gt;&lt;strong&gt;Dominique Townsend&lt;/strong&gt;&lt;/a&gt;&lt;br /&gt;\nJey Tsong Khapa Associate Professor of Indo-Tibetan Buddhism&lt;br /&gt;\n&lt;br /&gt;\n&lt;strong&gt;The Columbia Colloquium&lt;/strong&gt;&amp;nbsp;is an interdisciplinary conversation series led by President Jennifer L. Mnookin and some of Columbia University&amp;rsquo;s remarkable faculty members, which brings together scholars with a wide range of expertise and perspectives to grapple with some of the biggest questions of our time.&lt;/p&gt;\n&lt;p&gt;In this event,&amp;nbsp;the panel will explore questions about what makes us human, with a focus on consciousness and creativity. We hope you can join us.&amp;nbsp;You can visit&amp;nbsp;&lt;a href=\"https://rebrand.ly/ColumbiaColloquium\" target=\"_blank\"&gt;the Columbia Colloquium webpage&lt;/a&gt; to learn more about upcoming events and watch previous sessions.&lt;br /&gt;\n&lt;br /&gt;\nAdvanced registration is required for in-person attendance. Light refreshments will be served.&lt;/p&gt;\n&lt;p&gt;&lt;br /&gt;\n&lt;strong&gt;&lt;a href=\"https://rebrand.ly/ColumbiaColloquium_BeingHuman\" target=\"_blank\"&gt;REGISTER HERE&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;",
+      "start_date": "2026-12-02T17:00:00-05:00",
+      "end_date": "2026-12-02T18:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "HUMANITIES"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a186b96c-01a1-87dd31ab-00002326events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Low Library, 535 W. 116 St., New York, NY 10027\tRotunda",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "University Programs",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "University Programs",
+          "tags": [
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/universityprograms",
+            "Postdocs",
+            "Discussion",
+            "Graduate Students",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/universityprograms",
+            "Postdocs",
+            "Discussion",
+            "Graduate Students",
+            "Other"
           ]
         }
       }
@@ -6540,6 +6222,7 @@
             "org/UniversityEvents",
             "org/soa",
             "Postdocs",
+            "org/ColumbiaCollege",
             "Prospective Students",
             "Graduate Students",
             "Trainees",
@@ -6558,6 +6241,7 @@
             "org/UniversityEvents",
             "org/soa",
             "Postdocs",
+            "org/ColumbiaCollege",
             "Prospective Students",
             "Graduate Students",
             "Trainees",
@@ -6596,6 +6280,7 @@
         "additional_info": {
           "department": "SPS",
           "tags": [
+            "org/neighbors",
             "org/forum",
             "org/CCS",
             "org/EJCJC",
@@ -6724,6 +6409,7 @@
             "Trainees",
             "org/cumc_hiccc",
             "Education",
+            "org/pathology",
             "org/cumc"
           ],
           "audience": [
@@ -6761,6 +6447,7 @@
             "Trainees",
             "org/cumc_hiccc",
             "Education",
+            "org/pathology",
             "org/cumc"
           ]
         }
@@ -7200,6 +6887,7 @@
             "org/UniversityEvents",
             "org/universitylife",
             "Postdocs",
+            "org/ColumbiaCollege",
             "org/ColumbiaHealth",
             "Graduate Students",
             "Wellness",
@@ -7214,6 +6902,7 @@
             "org/UniversityEvents",
             "org/universitylife",
             "Postdocs",
+            "org/ColumbiaCollege",
             "org/ColumbiaHealth",
             "Graduate Students",
             "Wellness",
@@ -7352,6 +7041,79 @@
       }
     },
     {
+      "id": "evt_columbia_433d6e1b",
+      "name": "Renaissance Men: A Conversation with Harriet A. Washington",
+      "type": "Academic",
+      "location_id": "loc_virtual",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;Join Columbia University&amp;rsquo;s Master of Science in Bioethics program on Thursday, December 3, 2026, from 6:00-7:15 p.m. EDT for an online conversation celebrating faculty member Harriet A. Washington&amp;rsquo;s new book, &lt;em&gt;Renaissance Men: Agents of Medical and Cultural Modernity&lt;/em&gt;. Bringing contemporary ethical questions to bear on the history of medicine and culture, this event will explore those whose achievements we remember, whose stories we neglect, and what their choices mean for medicine today.&lt;/p&gt;\n&lt;p&gt;In &lt;em&gt;Renaissance Men&lt;/em&gt;, Washington (winner of the National Book Critics Circle Award for Nonfiction for Medical Apartheid) examines the lives of three Black physicians whose influence extended beyond clinical practice: James McCune Smith, Rudolph Fisher, and Louis T. Wright. Working in New York City across different generations, these men advanced medical knowledge while contributing to cultural life and confronting racial injustice. &lt;em&gt;Renaissance Men&lt;/em&gt; consider both their achievements and the forces that obscured their place in American history.&lt;/p&gt;\n&lt;p&gt;Washington will be joined by Columbia historian Samuel Kelton Roberts Jr., PhD, and other Columbia faculty for a discussion moderated by Robert Klitzman, MD, director of Columbia&amp;rsquo;s Master of Science in Bioethics program. They will consider the book&amp;rsquo;s historical subjects and the ethical questions their lives pose for institutions, clinicians, and the public.&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;For questions about this event, please contact Marie Gugnishev (mg4441@columbia.edu).&lt;br /&gt;\n&lt;br /&gt;\nTo obtain additional information about program offerings at Columbia University&amp;rsquo;s School of Professional Studies, please inquire@sps.columbia.edu.&lt;br /&gt;\n&lt;br /&gt;\nPlease visit &lt;a href=\"https://preparedness.columbia.edu/\" target=\"_blank\"&gt;Columbia University&amp;rsquo;s Hub for Emergency Preparedness&lt;/a&gt; to stay up to date on the latest campus health and safety policies.&lt;br /&gt;\n&lt;br /&gt;\nIf you require closed captioning, sign-language interpretation, or other accommodations, please contact disability@columbia.edu, at least 10 days in advance. Services requested less than 10 days in advance cannot be guaranteed.&lt;br /&gt;\n&lt;br /&gt;\nThis event is open to individuals irrespective of identity and sex.&lt;/p&gt;",
+      "start_date": "2026-12-03T23:00:00-05:00",
+      "end_date": "2026-12-04T00:15:00-05:00",
+      "category": [
+        "EDUCATION",
+        "TECH",
+        "HUMANITIES"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a20cd0aa-01a2-0e1a8ad2-00002768events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Online Event",
+          "type": "virtual"
+        },
+        "organizer": {
+          "name": "SPS",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "SPS",
+          "tags": [
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Online",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Online",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Other"
+          ]
+        }
+      }
+    },
+    {
       "id": "evt_columbia_efc0c44d",
       "name": "The Tallis Scholars: Hail Mary",
       "type": "Performance",
@@ -7428,6 +7190,61 @@
       }
     },
     {
+      "id": "evt_columbia_b3f402f8",
+      "name": "Columbia Serves: Morningside Park Cleanup",
+      "type": "Academic",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;Join University Life and the &lt;a href=\"https://www.morningsidepark.org/\"&gt;Friends of Morningside Park&lt;/a&gt;&amp;nbsp;volunteer organization for a morning spent giving back to the community. Help keep this beloved space beautiful through an organized clean-up, and enjoy a light breakfast with coffee or&amp;nbsp;hot chocolate&amp;nbsp;before we head out.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Details to keep in mind&lt;/strong&gt;:&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Where Should I Meet ULife?&amp;nbsp;&lt;/strong&gt;Kent Hall 201&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;What&amp;rsquo;s Included?&lt;/strong&gt;&amp;nbsp;Hand warmers, cleanup supplies, a light breakfast with dietary restrictions* in mind, and good company&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;What Should I Wear?&amp;nbsp;&lt;/strong&gt;Comfortable, warm clothes that you don&amp;rsquo;t mind getting dirty&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;What Should I Bring?&lt;/strong&gt;&amp;nbsp;Water&amp;nbsp;and a hat are recommended for this program&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Anything else I should know?&lt;/strong&gt;&amp;nbsp;This event involves physical activity, including climbing steps&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;*Vegetarian and gluten-free options will be available for the breakfast portion.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The &lt;strong&gt;Columbia Serves&lt;/strong&gt; series invites you to make a positive impact through meaningful service opportunities both on and off campus. Get involved, explore issues you care about, and make a difference in your community.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Registration is required; CUID holders only.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;What if I need accommodations?&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Columbia University makes every effort to accommodate individuals with disabilities. If you require accommodations to attend an event at Columbia University, please contact Disability Services (disability@columbia.edu or 212-854-2388) at least 10 days in advance of the event.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;Will my photo be taken?&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Photographs and video may be taken at this event. By taking part in this event, you grant the organizers full rights to use the resulting images and to maintain in perpetuity copies of such recording in the collections of Columbia University. If you do not wish to be photographed, please inform an event organizer.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;By registering and attending this event, you agree to abide by&amp;nbsp;&lt;a href=\"https://universitypolicies.columbia.edu/\" target=\"_blank\"&gt;a&lt;/a&gt;&lt;a href=\"https://universitypolicies.columbia.edu/\" target=\"_blank\"&gt;ll applicable University policies&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;",
+      "start_date": "2026-12-04T13:00:00-05:00",
+      "end_date": "2026-12-04T16:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "SOCIAL"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a186b4d8-01a1-88bb27ea-00005698events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Kent Hall, 1140 Amsterdam Ave., New York, NY 10027\t201",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "UniversityLife",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "UniversityLife",
+          "tags": [
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "org/universitylife",
+            "Graduate Students",
+            "Community",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "org/universitylife",
+            "Graduate Students",
+            "Community",
+            "Other"
+          ]
+        }
+      }
+    },
+    {
       "id": "evt_columbia_2a2b54f5",
       "name": "Columbia University's 25th Annual Capital for Good Conference",
       "type": "Conference",
@@ -7499,61 +7316,63 @@
       }
     },
     {
-      "id": "evt_columbia_15c8e58b",
-      "name": "Connect with a CU Well Peer Leader at Lerner Ramps",
-      "type": "Academic",
-      "location_id": "loc_columbia_main",
+      "id": "evt_columbia_66611130",
+      "name": "ME Seminar: Priya Abiram",
+      "type": "Seminar",
+      "location_id": "loc_columbia_mudd",
       "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;The first&amp;nbsp;Friday of each month from 12:00 PM - 3:00 PM our CU Well Peer Leaders&amp;nbsp;are&amp;nbsp;hanging&amp;nbsp;out&amp;nbsp;at the&amp;nbsp;Lerner&amp;nbsp;Ramps!&amp;nbsp;They&amp;nbsp;are&amp;nbsp;well-versed&amp;nbsp;on&amp;nbsp;information&amp;nbsp;about&amp;nbsp;health&amp;nbsp;&amp;amp;&amp;nbsp;well-being&amp;nbsp;resources&amp;nbsp;provided by Alice! Health Promotion and Columbia Health. Stop by&amp;nbsp;to chat, get connected to Columbia Health resources,&amp;nbsp;learn&amp;nbsp;about&amp;nbsp;ways to get involved,&amp;nbsp;or just to grab any of our well-being freebies (sleep kits, stickers, lip balm).&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Interested&amp;nbsp;in getting involved? Learn&amp;nbsp;more&amp;nbsp;on&amp;nbsp;the&amp;nbsp;&lt;a href=\"https://www.health.columbia.edu/content/student-employment-and-volunteer-opportunities\" target=\"_blank\"&gt;Student&amp;nbsp;Employment&amp;nbsp;and&amp;nbsp;Volunteer&lt;/a&gt;&amp;nbsp;&lt;a href=\"https://www.health.columbia.edu/content/student-employment-and-volunteer-opportunities\" target=\"_blank\"&gt;Opportunities&amp;nbsp;Page&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;&lt;em&gt;Columbia Health makes every effort to accommodate individuals with disabilities. If you&amp;nbsp;require&amp;nbsp;accommodations&amp;nbsp;to attend this event, contact Disability Services at 212-854-2388&amp;nbsp;or&amp;nbsp;&lt;a href=\"mailto:disability@columbia.edu\" target=\"_blank\"&gt;disability@columbia.edu&lt;/a&gt;&amp;nbsp;at least 5 days in advance of the event.&lt;/em&gt;&lt;/p&gt;",
-      "start_date": "2026-12-04T17:00:00-05:00",
-      "end_date": "2026-12-04T20:00:00-05:00",
+      "description": "&lt;p&gt;&lt;strong&gt;Build What Comes Next: The Future of Space Exploration and Your Role in Shaping It&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Priya Abiram&lt;/strong&gt;&lt;br /&gt;\nAerospace Engineer, VAST Space | Director of Research, Operation Period&lt;/p&gt;\n&lt;p&gt;Space exploration is entering a new era, and the most important breakthroughs are happening far beyond rockets. From autonomous spacecraft and artificial intelligence to advanced life support systems, space medicine, and sustainable habitats, the next generation of space technology is redefining what humans can accomplish beyond Earth and creating innovations with lasting impact here at home.&lt;/p&gt;\n&lt;p&gt;But what challenges still stand between us and a future where humans can sustainably live and work in space? And more importantly, who gets to help build that future?&lt;/p&gt;\n&lt;p&gt;Drawing from my experience designing spacecraft and astronaut life support systems across NASA, Blue Origin, VAST Space, and other aerospace companies, as well as my ongoing research in human spaceflight, I&amp;#39;ll explore the emerging technologies shaping the industry, the critical gaps engineers have yet to solve, and the opportunities opening up across the space sector.&lt;/p&gt;\n&lt;p&gt;Beyond the technology, this talk challenges the traditional idea that we must wait for experience, credentials, or permission before contributing to meaningful innovation. I&amp;#39;ll share practical strategies for finding opportunities in aerospace, building technical experience, developing impactful projects, and creating your own path when conventional doors don&amp;#39;t exist.&lt;/p&gt;\n&lt;p&gt;The future of space exploration isn&amp;#39;t something we have to wait for. It&amp;#39;s something we can start building today.&lt;/p&gt;\n&lt;p&gt;Priya Abiram is an aerospace engineer, research astronaut-in-training, and pilot advancing technologies for human spaceflight and life on Earth. She designs astronaut life support systems at VAST Space and serves as Director of Research at Operation Period, where she is preparing to lead pioneering research on menstrual health in microgravity aboard Virgin Galactic in 2027. She previously held engineering and research roles at NASA, Blue Origin, Boeing, and Inversion Space. Priya holds a B.S. in Mechanical Engineering and an M.Eng. in Aerospace Engineering from Cornell University. A TEDx speaker, U.S. Congressional Award Gold Medalist, Her Campus x e.l.f. Beauty 22 Under 22 honoree, and Payload 30 Under 30 recipient, she is passionate about advancing human space exploration and making STEM more accessible through her science communication channel @priya_abiram&lt;/p&gt;",
+      "start_date": "2026-12-04T16:00:00-05:00",
+      "end_date": "2026-12-04T17:00:00-05:00",
       "category": [
         "EDUCATION",
-        "HEALTH"
+        "TECH"
       ],
       "source": "columbia",
       "source_group": "Columbia",
       "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a0fba490-01a0-fdbdb3a4-000048a6events%40columbia.edu&recurrenceId=",
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a207a590-01a2-092cd99c-0000314cevents%40columbia.edu&recurrenceId=",
         "source_name": "Columbia University",
         "venue": {
-          "name": "Lerner Hall, 2920 Broadway, New York, NY 10027\t2nd Fl Ramps &amp; Piano Lounge",
+          "name": "Mudd Building",
+          "address": "500 W 120th St, New York, NY 10027",
           "type": "venue"
         },
         "organizer": {
-          "name": "Columbia Health",
+          "name": "SEAS - Mechanical Engineering",
           "type": "organizer"
         },
         "additional_info": {
-          "department": "Columbia Health",
+          "department": "SEAS - Mechanical Engineering",
           "tags": [
-            "Alice - Well-being Workshops",
             "Morningside",
             "Type",
             "Location",
             "Audience",
             "Category",
+            "Seminar",
             "Student",
+            "Faculty",
+            "Staff",
             "Events open to",
             "org/UniversityEvents",
-            "org/universitylife",
             "Postdocs",
-            "org/ColumbiaHealth",
             "Graduate Students",
-            "Wellness",
-            "Education"
+            "org/seas_me",
+            "Engineering"
           ],
           "audience": [
             "Category",
+            "Seminar",
             "Student",
+            "Faculty",
+            "Staff",
             "Events open to",
             "org/UniversityEvents",
-            "org/universitylife",
             "Postdocs",
-            "org/ColumbiaHealth",
             "Graduate Students",
-            "Wellness",
-            "Education"
+            "org/seas_me",
+            "Engineering"
           ]
         }
       }
@@ -7679,6 +7498,141 @@
             "org/UniversityEvents",
             "Graduate Students",
             "Other"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_e28df826",
+      "name": "Leadership and Professional Development Webinar with Westley Holiday",
+      "type": "Academic",
+      "location_id": "loc_virtual",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;The Columbia University&amp;rsquo;s M.S. Nonprofit Management program hosts a leadership and professional development webinar with special guest, Westley Todd Holiday.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Speaker:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Westley Todd Holiday&lt;/strong&gt;, Co-CEO, Strategy &amp;amp; Development Director, ARTs Program&lt;/p&gt;\n&lt;p&gt;Westley Todd Holiday was born in Florida and lived in New York City for nearly two decades. Originally trained in the arts, he has spent almost 20 years working as an administrator in the healthcare and nonprofit sectors, bringing a people-centered and results-driven approach to leadership.&lt;/p&gt;\n&lt;p&gt;Raised by parents who were both first-generation college graduates and met at a historically Black college and university, Westley developed a deep respect for education early in life. His background in project management and collaborative leadership continues to guide his work across mission-driven organizations.&lt;/p&gt;\n&lt;p&gt;Co-CEO Westley Todd Holiday is a former Broadway artist and performer and a graduate of Columbia University, where he earned a Master of Science in Nonprofit Management. He was named 2025 Strategic Advisor of the Year at the Fluxx Awards in Las Vegas for his leadership and strategic impact.&lt;/p&gt;\n&lt;p&gt;In addition to HH&amp;amp;A, Westley currently serves as the Senior Project Manager at the Rhode Island School of Design. He was the former Director of Strategic Engagement and Project Management at the Columbia University Mailman School of Public Health. He completed his term as Board President of the Empire City Men&amp;rsquo;s Chorus in June 2020.&lt;/p&gt;\n&lt;p&gt;He holds a Master of Science in Nonprofit Management from Columbia University and a Bachelor of Fine Arts in Music Theatre with a minor in Business from the University of Central Florida. He is a LEAN for Healthcare Practitioner, holds an Advanced Diploma in Project Management from New York University, and is a proud member of Broadway&amp;rsquo;s Actors&amp;rsquo; Equity Association.&lt;/p&gt;\n&lt;p&gt;&lt;br /&gt;\nFor questions about this event, please contact Lonni Ryan, lr2917@columbia.edu.&lt;br /&gt;\n&lt;br /&gt;\nTo obtain additional information about program offerings at Columbia University&amp;rsquo;s School of Professional Studies, please inquire@sps.columbia.edu.&lt;br /&gt;\n&lt;br /&gt;\nPlease visit &lt;a href=\"https://preparedness.columbia.edu/\" target=\"_blank\"&gt;Columbia University&amp;rsquo;s Hub for Emergency Preparedness&lt;/a&gt; to stay up to date on the latest campus health and safety policies.&lt;br /&gt;\n&lt;br /&gt;\nIf you require closed captioning, sign-language interpretation, or other accommodations, please contact disability@columbia.edu, at least 10 days in advance. Services requested less than 10 days in advance cannot be guaranteed.&lt;br /&gt;\n&lt;br /&gt;\nThis event is open to individuals irrespective of identity and sex.&lt;/p&gt;",
+      "start_date": "2026-12-04T17:00:00-05:00",
+      "end_date": "2026-12-04T18:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "TECH",
+        "HUMANITIES"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a20cd0aa-01a2-0e17985f-000026b1events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Online Event",
+          "type": "virtual"
+        },
+        "organizer": {
+          "name": "SPS",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "SPS",
+          "tags": [
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Online",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Online",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Other"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_15c8e58b",
+      "name": "Connect with a CU Well Peer Leader at Lerner Ramps",
+      "type": "Academic",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;The first&amp;nbsp;Friday of each month from 12:00 PM - 3:00 PM our CU Well Peer Leaders&amp;nbsp;are&amp;nbsp;hanging&amp;nbsp;out&amp;nbsp;at the&amp;nbsp;Lerner&amp;nbsp;Ramps!&amp;nbsp;They&amp;nbsp;are&amp;nbsp;well-versed&amp;nbsp;on&amp;nbsp;information&amp;nbsp;about&amp;nbsp;health&amp;nbsp;&amp;amp;&amp;nbsp;well-being&amp;nbsp;resources&amp;nbsp;provided by Alice! Health Promotion and Columbia Health. Stop by&amp;nbsp;to chat, get connected to Columbia Health resources,&amp;nbsp;learn&amp;nbsp;about&amp;nbsp;ways to get involved,&amp;nbsp;or just to grab any of our well-being freebies (sleep kits, stickers, lip balm).&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Interested&amp;nbsp;in getting involved? Learn&amp;nbsp;more&amp;nbsp;on&amp;nbsp;the&amp;nbsp;&lt;a href=\"https://www.health.columbia.edu/content/student-employment-and-volunteer-opportunities\" target=\"_blank\"&gt;Student&amp;nbsp;Employment&amp;nbsp;and&amp;nbsp;Volunteer&lt;/a&gt;&amp;nbsp;&lt;a href=\"https://www.health.columbia.edu/content/student-employment-and-volunteer-opportunities\" target=\"_blank\"&gt;Opportunities&amp;nbsp;Page&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;&lt;em&gt;Columbia Health makes every effort to accommodate individuals with disabilities. If you&amp;nbsp;require&amp;nbsp;accommodations&amp;nbsp;to attend this event, contact Disability Services at 212-854-2388&amp;nbsp;or&amp;nbsp;&lt;a href=\"mailto:disability@columbia.edu\" target=\"_blank\"&gt;disability@columbia.edu&lt;/a&gt;&amp;nbsp;at least 5 days in advance of the event.&lt;/em&gt;&lt;/p&gt;",
+      "start_date": "2026-12-04T17:00:00-05:00",
+      "end_date": "2026-12-04T20:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "HEALTH"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb70-a0fba490-01a0-fdbdb3a4-000048a6events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Lerner Hall, 2920 Broadway, New York, NY 10027\t2nd Fl Ramps &amp; Piano Lounge",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "Columbia Health",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Columbia Health",
+          "tags": [
+            "Alice - Well-being Workshops",
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "org/universitylife",
+            "Postdocs",
+            "org/ColumbiaCollege",
+            "org/ColumbiaHealth",
+            "Graduate Students",
+            "Wellness",
+            "Education"
+          ],
+          "audience": [
+            "Category",
+            "Student",
+            "Events open to",
+            "org/UniversityEvents",
+            "org/universitylife",
+            "Postdocs",
+            "org/ColumbiaCollege",
+            "org/ColumbiaHealth",
+            "Graduate Students",
+            "Wellness",
+            "Education"
           ]
         }
       }
@@ -7833,12 +7787,162 @@
       }
     },
     {
+      "id": "evt_columbia_f7d613a6",
+      "name": "Louis Armstrong Jazz Performance Program Presents:  Linda Oh",
+      "type": "Performance",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;Register by clicking &lt;a href=\"https://www.eventbrite.com/e/the-louis-armstrong-jazz-performance-program-tickets-2005163473928?utm_campaign=social&amp;amp;utm_content=attendeeshare&amp;amp;utm_medium=discovery&amp;amp;utm_term=es1-listing-c&amp;amp;aff=ebdsshcopyurl\" target=\"_blank\"&gt;here!&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+      "start_date": "2026-12-05T00:00:00-05:00",
+      "end_date": "2026-12-05T01:30:00-05:00",
+      "category": [
+        "ARTS",
+        "MUSIC_PERFORMANCE",
+        "TECH",
+        "EDUCATION"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a1fd5d6c-01a1-ffe97e01-000046bdevents%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "The Forum at Columbia University, 601 W. 125th St., New York, NY 10027\t2nd floor",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "The Forum",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "The Forum",
+          "tags": [
+            "org/neighbors",
+            "org/forum",
+            "Manhattanville",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Music",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Postdocs",
+            "Prospective Students",
+            "Performance",
+            "Graduate Students",
+            "Trainees",
+            "Cultural",
+            "Concert"
+          ],
+          "audience": [
+            "Category",
+            "Music",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Postdocs",
+            "Prospective Students",
+            "Performance",
+            "Graduate Students",
+            "Trainees",
+            "Cultural",
+            "Concert"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_bcc76517",
+      "name": "Special Guest Artist Linda May Han Oh In Concert (Free)",
+      "type": "Performance",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;Join us for a free and open-to-the-public concert featuring Linda May Han Oh, presented by the Louis Armstrong Jazz Performance Program, alongside Columbia University Jazz Ensembles. The performance will take place on Friday, December 4th, 2026, at 7:30 PM at The Bollinger Forum, located at 605 W 125th St, New York, NY 10027. Registration is required to attend. For more details and to register, visit mpp.music.columbia.edu. Don&amp;rsquo;t miss this exciting musical experience!&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"https://www.eventbrite.com/e/the-louis-armstrong-jazz-performance-program-tickets-2005163473928\" target=\"_blank\"&gt;Register here!&lt;/a&gt;&lt;/p&gt;",
+      "start_date": "2026-12-05T00:00:00-05:00",
+      "end_date": "2026-12-05T02:00:00-05:00",
+      "category": [
+        "ARTS",
+        "EDUCATION",
+        "TECH"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a20cd0aa-01a2-0ec16fb4-00004423events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "The Forum at Columbia University, 601 W. 125th St., New York, NY 10027\t",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "Music Performance Program",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "Music Performance Program",
+          "tags": [
+            "org/MusicPerformance",
+            "Manhattanville",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Music",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Postdocs",
+            "org/ColumbiaCollege",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Concert"
+          ],
+          "audience": [
+            "Category",
+            "Music",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Postdocs",
+            "org/ColumbiaCollege",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Concert"
+          ]
+        }
+      }
+    },
+    {
       "id": "evt_columbia_9329ec8c",
       "name": "Columbia Ballet Collaborative's 20th Anniversary Gala",
       "type": "Performance",
       "location_id": "loc_columbia_main",
       "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;Columbia/Barnard Students: $15 (use discount code STUDENT)&lt;/p&gt;\n&lt;p&gt;General Admission: $33&lt;/p&gt;\n&lt;p&gt;Livestream tickets are available at this link:&amp;nbsp;&lt;a href=\"https://events.columbia.edu/go/CBCLivestreamTixFall2026\" target=\"_blank\"&gt;https://events.columbia.edu/go/CBCLivestreamTixFall2026&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;Join us for Columbia Ballet Collaborative&amp;#39;s 20th Anniversary Gala, featuring new original works by Claudia Schreier, Takehiro Ueyama, Danielle Diniz, Danielle Zuccaro, and George Balanchine&amp;#39;s &amp;quot;Who Cares?&amp;quot;! This season, we are looking back on the history of our organization and working with choreographers from CBC&amp;#39;s past. We are excited to celebrate CBC with you and continue developing CBC&amp;#39;s prominence as an arts organization at Columbia and in New York City.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Donate to CBC&amp;#39;s 20th Anniversary Season:&amp;nbsp;&lt;a href=\"https://securepay.cuit.columbia.edu/payment/pub/supportcbcfall2026/\" target=\"_blank\"&gt;DONATE NOW!&lt;/a&gt;&amp;nbsp;--&amp;nbsp;Bringing our fall and spring galas to the stage means closing a $20,000 gap in rehearsal space, production, and choreographic fees. Through our First, Second, Third, Fourth, and Fifth Position tiers, you all, our Friends of CBC, make this possible. Your support funds rehearsal space, production costs, and the growth of our programming, including our public school outreach work and free classes for the Columbia community. Twenty years of CBC were built by people who believed in this collaborative. We would love for you to be part of what comes next. With gratitude, Columbia Ballet Collaborative&lt;/p&gt;",
+      "description": "&lt;p&gt;!!TICKETS ARE SOLD OUT!!&lt;/p&gt;\n&lt;p&gt;Livestream tickets are available at this link:&amp;nbsp;&lt;a href=\"https://events.columbia.edu/go/CBCLivestreamTixFall2026\" target=\"_blank\"&gt;https://events.columbia.edu/go/CBCLivestreamTixFall2026&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;Join us for Columbia Ballet Collaborative&amp;#39;s 20th Anniversary Gala, featuring new original works by Claudia Schreier, Takehiro Ueyama, Danielle Diniz, Danielle Zuccaro, and George Balanchine&amp;#39;s &amp;quot;Who Cares?&amp;quot;! This season, we are looking back on the history of our organization and working with choreographers from CBC&amp;#39;s past. We are excited to celebrate CBC with you and continue developing CBC&amp;#39;s prominence as an arts organization at Columbia and in New York City.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Donate to CBC&amp;#39;s 20th Anniversary Season:&amp;nbsp;&lt;a href=\"https://securepay.cuit.columbia.edu/payment/pub/supportcbcfall2026/\" target=\"_blank\"&gt;DONATE NOW!&lt;/a&gt;&amp;nbsp;--&amp;nbsp;Bringing our fall and spring galas to the stage means closing a $20,000 gap in rehearsal space, production, and choreographic fees. Through our First, Second, Third, Fourth, and Fifth Position tiers, you all, our Friends of CBC, make this possible. Your support funds rehearsal space, production costs, and the growth of our programming, including our public school outreach work and free classes for the Columbia community. Twenty years of CBC were built by people who believed in this collaborative. We would love for you to be part of what comes next. With gratitude, Columbia Ballet Collaborative&lt;/p&gt;",
       "start_date": "2026-12-06T00:00:00-05:00",
       "end_date": "2026-12-06T02:00:00-05:00",
       "category": [
@@ -8036,6 +8140,7 @@
             "Events open to",
             "org/UniversityEvents",
             "Postdocs",
+            "org/PublicHealth",
             "Prospective Students",
             "Graduate Students",
             "Mailman School of Public Health",
@@ -8054,6 +8159,7 @@
             "Events open to",
             "org/UniversityEvents",
             "Postdocs",
+            "org/PublicHealth",
             "Prospective Students",
             "Graduate Students",
             "Mailman School of Public Health",
@@ -8291,6 +8397,7 @@
             "Events open to",
             "org/UniversityEvents",
             "Postdocs",
+            "org/ColumbiaCollege",
             "Prospective Students",
             "Graduate Students",
             "Trainees",
@@ -8310,12 +8417,88 @@
             "Events open to",
             "org/UniversityEvents",
             "Postdocs",
+            "org/ColumbiaCollege",
             "Prospective Students",
             "Graduate Students",
             "Trainees",
             "org/turkish",
             "Humanities",
             "Political Science"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_782ad262",
+      "name": "Celebration of &ldquo;The Last Avant-Garde&rdquo; Exhibition",
+      "type": "Academic",
+      "location_id": "loc_columbia_sipa",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;&lt;strong&gt;Registration REQUIRED by 4pm on December 4, 2026 in order to attend this event.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Please join the Harriman Institute, the Russian-American Cultural Center, and the Lazar Khidekel Society for a special event celebrating the success of &amp;quot;The Last Avant-Garde&amp;quot; exhibition, curated by &lt;strong&gt;Regina Khidekel&lt;/strong&gt;. This event will engage in in-depth discussions about creating a museum of our cultural heritage that will showcase private collections and the wealth of art and culture that our broader community brings to the United States and shares with other cultural communities. The inclusion of works from private collections is particularly significant, highlighting the relevance and richness of our archives, as well as the importance of preserving them, as they inspire us and offer a glimpse into the future.&lt;/p&gt;\n&lt;p&gt;This special event will celebrate the success of the exhibition and engage in in-depth discussions about creating a museum of our cultural heritage that will showcase private collections and the wealth of art and culture that our broader community brings to the United States and shares with other cultural communities.&lt;/p&gt;\n&lt;p&gt;Prominent Italian avant-garde scholars and Suprematist experts will participate in the discussion: Professor &lt;strong&gt;Elisa Maruelli&lt;/strong&gt;, graduate of the University of Rome, who based her dissertation on the Lazar Khidekel archive and presented Khidekel&amp;#39;s work at the Italian Pavilion at the 2025 Venice Biennale, and her mentor, &lt;strong&gt;Domenico Cizzoniti&lt;/strong&gt;, professor at the Polytechnic University of Milan, who as a student met Khidekel through his mentor Guido Canella, himself an influential figure in Milan&amp;#39;s post-war architectural culture with a keen interest in the artistic and architectural avant-garde. They will present personal and historical perspectives on the relevance of Lazar Khidekel&amp;#39;s planetary vision, as well as trace international connections and the transfer of knowledge between generations of scientists. &lt;strong&gt;Fredrick (Rick) Bell&lt;/strong&gt;, FAIA, Associate Professor at Columbia University and Associate Director of Columbia CBIPS, will contribute significantly to the goals of the discussion by drawing on his first-hand knowledge and experience in participating in the Lazar Khidekel Society&amp;#39;s activities at international exhibitions, awards ceremonies, and conferences.&lt;/p&gt;",
+      "start_date": "2026-12-07T22:30:00-05:00",
+      "end_date": "2026-12-08T01:30:00-05:00",
+      "category": [
+        "ARTS",
+        "EDUCATION",
+        "TECH",
+        "HUMANITIES"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a207aee0-01a2-0975fadb-00004656events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "International Affairs Building, 420 W. 118 St., New York, NY 10027\tMarshall D. Shulman Seminar Room, 1219",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "SIPA - Harriman Institute",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "SIPA - Harriman Institute",
+          "tags": [
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Russia",
+            "org/SIPA_HarrimanInstitute",
+            "Arts"
+          ],
+          "audience": [
+            "Category",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "Postdocs",
+            "Prospective Students",
+            "Graduate Students",
+            "Trainees",
+            "Russia",
+            "org/SIPA_HarrimanInstitute",
+            "Arts"
           ]
         }
       }
@@ -8461,6 +8644,7 @@
             "Panel",
             "Social Justice",
             "Postdocs",
+            "org/PublicHealth",
             "Global Programs",
             "Government and Public Policy",
             "Prospective Students",
@@ -8494,6 +8678,7 @@
             "Panel",
             "Social Justice",
             "Postdocs",
+            "org/PublicHealth",
             "Global Programs",
             "Government and Public Policy",
             "Prospective Students",
@@ -8573,8 +8758,8 @@
       }
     },
     {
-      "id": "evt_columbia_b8b27bb0",
-      "name": "Low Lounge: Snowplace Like Low",
+      "id": "evt_columbia_28754bdb",
+      "name": "Low Lounge: Snow Place Like Low",
       "type": "Performance",
       "location_id": "loc_columbia_main",
       "community_id": "com_columbia_general",
@@ -8630,88 +8815,6 @@
             "Wellness",
             "Community",
             "Other"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_8283c404",
-      "name": "Department of Genetics and Development Seminar Series",
-      "type": "Seminar",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;h3&gt;&lt;strong&gt;Aravinda Chakravarti,&lt;/strong&gt;&lt;strong&gt; PhD&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Director, Center for Human Genetics and Genomics&lt;/p&gt;\n&lt;p&gt;Professor, Institute for Systems Genetics&lt;/p&gt;\n&lt;p&gt;Professor, Department of Medicine&lt;/p&gt;\n&lt;p&gt;Muriel G. and George W. Singer Professor of Neuroscience and Physiology&lt;/p&gt;\n&lt;p&gt;Department of Neuroscience&lt;/p&gt;\n&lt;p&gt;NYC Langone&amp;nbsp;&lt;/p&gt;\n&lt;hr /&gt;\n&lt;h3&gt;&lt;strong&gt;Hosted by Drs. Gerard Karsenty &amp;amp; V. Alessandro Gennarino&lt;/strong&gt;&lt;/h3&gt;",
-      "start_date": "2026-12-08T21:00:00-05:00",
-      "end_date": "2026-12-08T22:00:00-05:00",
-      "category": [
-        "ARTS",
-        "EDUCATION",
-        "HEALTH",
-        "SCIENCE",
-        "TECH"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9f88df4a-019f-8b737aa2-00004ff4events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Hammer Health Sciences Center, 701 W. 168 St., New York, NY 10032\tin Room 312",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "CUMC - Genetics and Development",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "CUMC - Genetics and Development",
-          "tags": [
-            "Medical Center",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Seminar",
-            "Student",
-            "Faculty",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Basic Health Sciences",
-            "Clinical Health Sciences",
-            "Research",
-            "org/cumc_genetics_dev",
-            "Postdocs",
-            "Prospective Students",
-            "Teaching and Learning",
-            "Graduate Students",
-            "College of Physicians and Surgeons",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "org/cumc_hiccc",
-            "org/cumc"
-          ],
-          "audience": [
-            "Category",
-            "Seminar",
-            "Student",
-            "Faculty",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Basic Health Sciences",
-            "Clinical Health Sciences",
-            "Research",
-            "org/cumc_genetics_dev",
-            "Postdocs",
-            "Prospective Students",
-            "Teaching and Learning",
-            "Graduate Students",
-            "College of Physicians and Surgeons",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "org/cumc_hiccc",
-            "org/cumc"
           ]
         }
       }
@@ -8791,6 +8894,90 @@
       }
     },
     {
+      "id": "evt_columbia_8283c404",
+      "name": "Department of Genetics and Development Seminar Series",
+      "type": "Seminar",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;h3&gt;&lt;strong&gt;Aravinda Chakravarti,&lt;/strong&gt;&lt;strong&gt; PhD&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Director, Center for Human Genetics and Genomics&lt;/p&gt;\n&lt;p&gt;Professor, Institute for Systems Genetics&lt;/p&gt;\n&lt;p&gt;Professor, Department of Medicine&lt;/p&gt;\n&lt;p&gt;Muriel G. and George W. Singer Professor of Neuroscience and Physiology&lt;/p&gt;\n&lt;p&gt;Department of Neuroscience&lt;/p&gt;\n&lt;p&gt;NYC Langone&amp;nbsp;&lt;/p&gt;\n&lt;hr /&gt;\n&lt;h3&gt;&lt;strong&gt;Hosted by Drs. Gerard Karsenty &amp;amp; V. Alessandro Gennarino&lt;/strong&gt;&lt;/h3&gt;",
+      "start_date": "2026-12-08T21:00:00-05:00",
+      "end_date": "2026-12-08T22:00:00-05:00",
+      "category": [
+        "ARTS",
+        "EDUCATION",
+        "HEALTH",
+        "SCIENCE",
+        "TECH"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-9f88df4a-019f-8b737aa2-00004ff4events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Hammer Health Sciences Center, 701 W. 168 St., New York, NY 10032\tin Room 312",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "CUMC - Genetics and Development",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "CUMC - Genetics and Development",
+          "tags": [
+            "Medical Center",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Seminar",
+            "Student",
+            "Faculty",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Basic Health Sciences",
+            "Clinical Health Sciences",
+            "Research",
+            "org/cumc_genetics_dev",
+            "Postdocs",
+            "Prospective Students",
+            "Teaching and Learning",
+            "Graduate Students",
+            "College of Physicians and Surgeons",
+            "Graduate School of Arts and Sciences",
+            "Trainees",
+            "org/cumc_hiccc",
+            "org/pathology",
+            "org/cumc"
+          ],
+          "audience": [
+            "Category",
+            "Seminar",
+            "Student",
+            "Faculty",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Basic Health Sciences",
+            "Clinical Health Sciences",
+            "Research",
+            "org/cumc_genetics_dev",
+            "Postdocs",
+            "Prospective Students",
+            "Teaching and Learning",
+            "Graduate Students",
+            "College of Physicians and Surgeons",
+            "Graduate School of Arts and Sciences",
+            "Trainees",
+            "org/cumc_hiccc",
+            "org/pathology",
+            "org/cumc"
+          ]
+        }
+      }
+    },
+    {
       "id": "evt_columbia_da9d0477",
       "name": "Visual Arts Lecture Series: Paul Pfeiffer",
       "type": "Seminar",
@@ -8821,6 +9008,7 @@
         "additional_info": {
           "department": "Lenfest Center for the Arts",
           "tags": [
+            "org/neighbors",
             "Manhattanville",
             "Type",
             "Location",
@@ -8861,6 +9049,83 @@
             "Trainees",
             "org/lenfest",
             "Arts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_86571508",
+      "name": "Ready for the Future? Rethinking Education for the Age of AI",
+      "type": "Academic",
+      "location_id": "loc_virtual",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;Co-hosted by the Columbia SPS M.S. in Technology Management and the Consulate General of Switzerland in New York, this event brings together a range of voices from education, industry, and policy to explore how education can prepare graduates for workplaces where humans and machines work side-by-side. How must we teach, inside and outside the classroom, and which skill sets will be critical to thriving in an AI-augmented workplace?&lt;br /&gt;\n&lt;br /&gt;\nPanelists will examine how employers are reshaping their expectations about the future of the workforce and how the tension between the speed of innovation and the pace of policy is impacting the skills students need to learn. They will discuss what students expect from academic institutions in order to be equipped for new career paths, and how institutions are adapting curricula and experiential learning as technology evolves. Finally, the panelists will consider which frameworks can support lifelong learning as the nature of work continues to change.&lt;br /&gt;\n&lt;br /&gt;\nThe discussion will be interactive, and audience members are encouraged to share their views and questions throughout.&lt;br /&gt;\n&lt;br /&gt;\n&lt;strong&gt;Please note that the presentation will begin at 6:45pm for the online audience.&lt;/strong&gt;&lt;br /&gt;\n&lt;br /&gt;\nFor questions about this event, please contact the Technology Management program at sps-techmgmt@columbia.edu.&lt;br /&gt;\n&lt;br /&gt;\nTo obtain additional information about program offerings at Columbia University&amp;rsquo;s School of Professional Studies, please contact an Admissions Counselor at inquire@sps.columbia.edu.&lt;br /&gt;\n&lt;br /&gt;\nIf you require closed captioning, sign-language interpretation or any other disability accommodations, please contact Disability Services, disability@columbia.edu, at least 10 days in advance.&lt;br /&gt;\n&lt;br /&gt;\nPlease visit Columbia University&amp;rsquo;s Hub for Emergency Preparedness to stay up to date on the latest campus health and safety policies.&lt;br /&gt;\n&lt;br /&gt;\nThis event is open to individuals irrespective of identity and sex.&lt;/p&gt;",
+      "start_date": "2026-12-08T23:30:00-05:00",
+      "end_date": "2026-12-09T02:00:00-05:00",
+      "category": [
+        "EDUCATION",
+        "TECH",
+        "HUMANITIES"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a1f310b4-01a1-f579b4e4-000074e7events%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "Online Event",
+          "type": "virtual"
+        },
+        "organizer": {
+          "name": "SPS",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "SPS",
+          "tags": [
+            "AI",
+            "Morningside",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Reception",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Discussion",
+            "Graduate Students",
+            "Trainees",
+            "Education"
+          ],
+          "audience": [
+            "Category",
+            "Reception",
+            "Family-friendly",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Public",
+            "Alumni",
+            "Events open to",
+            "org/UniversityEvents",
+            "Panel",
+            "org/sps",
+            "Postdocs",
+            "Prospective Students",
+            "Discussion",
+            "Graduate Students",
+            "Trainees",
+            "Education"
           ]
         }
       }
@@ -9146,7 +9411,7 @@
       "type": "Academic",
       "location_id": "loc_virtual",
       "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;&lt;strong&gt;Title&lt;/strong&gt;: Twenty-five Years of Research on Treatment of Opioid Use Disorder: What Have We Learned?&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Speaker&lt;/strong&gt;: Edward Nunes, MD; Professor of Psychiatry at Columbia University Irving Medical Center&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Description&lt;/strong&gt;: Dr. Nunes will review research on treatments for opioid use disorder from his group and colleagues over the last 25 years, much of it from multi-site studies in the NIDA Clinical Trials Network, as well as single site studies conducted locally, and landmark studies from the field at large.&amp;nbsp;Key findings include the poor outcome of so called &amp;quot;detoxification&amp;quot; or withdrawal from opioids, carrying a high risk of relapse, to efforts to reduce dropout from treatment with the effective maintenance medications, methadone, buprenorphine, or injection naltrexone, as well as studies comparing the effectiveness of these medications.&amp;nbsp;Ample time will be saved for interactive discussion focused on the question of what next steps are needed in research to further advance the field.&lt;/p&gt;",
+      "description": "&lt;p&gt;&lt;strong&gt;Title&lt;/strong&gt;: Twenty-five Years of Research on Treatment of Opioid Use Disorder: What Have We Learned?&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Speaker&lt;/strong&gt;: Edward Nunes, MD; Professor of Psychiatry at Columbia University Irving Medical Center and Co-Director of CHOSEN.&amp;nbsp;Dr. Nunes has spent his career conducting clinical trials on treatments for substance use disorders and co-occurring substance and plus depression or other mental health disorders. For the past 25 years, as a Principal Investigator in the NIDA Clinical Trials Network, he has co-led several major clinical trials on medication treatments for opioid disorders. These medications--methadone, buprenorphine, and naltrexone&amp;mdash;are remarkably effective at putting opioid use disorder into remission and preventing overdoses, but they are widely misunderstood and underutilized.&amp;nbsp;The thrust of this work has been to find ways to improve the effectiveness of these medications in practice, in order to increase their adoption system wide.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Description&lt;/strong&gt;: Dr. Nunes will review research on treatments for opioid use disorder from his group and colleagues over the last 25 years, much of it from multi-site studies in the NIDA Clinical Trials Network, as well as single site studies conducted locally, and landmark studies from the field at large.&amp;nbsp;Key findings include the poor outcome of so called &amp;quot;detoxification&amp;quot; or withdrawal from opioids, carrying a high risk of relapse, to efforts to reduce dropout from treatment with the effective maintenance medications, methadone, buprenorphine, or injection naltrexone, as well as studies comparing the effectiveness of these medications.&amp;nbsp;Ample time will be saved for interactive discussion focused on the question of what next steps are needed in research to further advance the field.&lt;/p&gt;",
       "start_date": "2026-12-09T21:00:00-05:00",
       "end_date": "2026-12-09T22:30:00-05:00",
       "category": [
@@ -9193,6 +9458,8 @@
             "School of Social Work",
             "Research",
             "Postdocs",
+            "org/PublicHealth",
+            "org/irvinginstitute",
             "Prospective Students",
             "Healthcare",
             "Graduate Students",
@@ -9219,6 +9486,8 @@
             "School of Social Work",
             "Research",
             "Postdocs",
+            "org/PublicHealth",
+            "org/irvinginstitute",
             "Prospective Students",
             "Healthcare",
             "Graduate Students",
@@ -9226,6 +9495,81 @@
             "Mailman School of Public Health",
             "Trainees",
             "org/cumc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt_columbia_6b8f27e3",
+      "name": "Hanukkah at CUIMC",
+      "type": "Academic",
+      "location_id": "loc_columbia_main",
+      "community_id": "com_columbia_general",
+      "description": "&lt;p&gt;The Jewish Cultural Employee Resource Group (ERG) invites you to celebrate the Festival of Lights with the CUIMC Community!!&amp;nbsp; Join Us as We Recite the Blessings Together, Light the Hanukkah Menorah, Spin the Dreidel, and Enjoy Music and Holiday Treats.&lt;/p&gt;\n&lt;hr /&gt;\n&lt;p&gt;Advanced registration is required.&amp;nbsp; All CUID holders are welcome to register and join.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;All Attendees Must Comply with Columbia Fire Safety Regulations&lt;/strong&gt;&lt;/p&gt;",
+      "start_date": "2026-12-09T22:00:00-05:00",
+      "end_date": "2026-12-09T23:30:00-05:00",
+      "category": [
+        "HEALTH",
+        "SOCIAL",
+        "TECH",
+        "EDUCATION"
+      ],
+      "source": "columbia",
+      "source_group": "Columbia",
+      "metadata": {
+        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-a207aa4c-01a2-0a3a5137-00005d4bevents%40columbia.edu&recurrenceId=",
+        "source_name": "Columbia University",
+        "venue": {
+          "name": "50 Haven Ave., New York, NY 10032\tMain Lounge",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "We Are CUIMC",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "department": "We Are CUIMC",
+          "tags": [
+            "org/CUIMCstaff",
+            "org/CUIMChr",
+            "Medical Center",
+            "Type",
+            "Location",
+            "Audience",
+            "Category",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Events open to",
+            "org/UniversityEvents",
+            "Human Resources",
+            "Dinner",
+            "Discussion",
+            "College of Dental Medicine",
+            "College of Physicians and Surgeons",
+            "Columbia Nursing",
+            "Trainees",
+            "Community",
+            "Cultural",
+            "Other"
+          ],
+          "audience": [
+            "Category",
+            "Student",
+            "Faculty",
+            "Staff",
+            "Events open to",
+            "org/UniversityEvents",
+            "Human Resources",
+            "Dinner",
+            "Discussion",
+            "College of Dental Medicine",
+            "College of Physicians and Surgeons",
+            "Columbia Nursing",
+            "Trainees",
+            "Community",
+            "Cultural",
+            "Other"
           ]
         }
       }
@@ -9384,159 +9728,6 @@
       }
     },
     {
-      "id": "evt_columbia_e4e081f0",
-      "name": "Biochemistry &amp; Molecular Biophysics Seminar: Shixin Liu, PhD",
-      "type": "Seminar",
-      "location_id": "loc_columbia_main",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;&lt;strong&gt;Thursday, December 10th&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Shixin Liu, PhD&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Associate Professor&lt;/p&gt;\n&lt;p&gt;Rockefeller University&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Hosted by Dr. Akanksha Thawani&lt;/em&gt;&lt;/p&gt;",
-      "start_date": "2026-12-10T21:00:00-05:00",
-      "end_date": "2026-12-10T22:00:00-05:00",
-      "category": [
-        "ARTS",
-        "EDUCATION",
-        "HEALTH",
-        "SCIENCE",
-        "TECH"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a1c9e291-01a1-cc8acc70-00002ef4events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "Hammer Health Sciences Center, 701 W. 168 St., New York, NY 10032\tRoom 312",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "Biochemistry and Molecular Biophysics",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "Biochemistry and Molecular Biophysics",
-          "tags": [
-            "org/BMB",
-            "Medical Center",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Seminar",
-            "Student",
-            "Faculty",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Basic Health Sciences",
-            "Research",
-            "Postdocs",
-            "Prospective Students",
-            "Teaching and Learning",
-            "Graduate Students",
-            "College of Physicians and Surgeons",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "Education",
-            "org/cumc"
-          ],
-          "audience": [
-            "Category",
-            "Seminar",
-            "Student",
-            "Faculty",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Basic Health Sciences",
-            "Research",
-            "Postdocs",
-            "Prospective Students",
-            "Teaching and Learning",
-            "Graduate Students",
-            "College of Physicians and Surgeons",
-            "Graduate School of Arts and Sciences",
-            "Trainees",
-            "Education",
-            "org/cumc"
-          ]
-        }
-      }
-    },
-    {
-      "id": "evt_columbia_1606907e",
-      "name": "Unequal Comrades: Western Ukrainians in the Postwar Communist Party",
-      "type": "Academic",
-      "location_id": "loc_columbia_sipa",
-      "community_id": "com_columbia_general",
-      "description": "&lt;p&gt;&lt;strong&gt;Registration REQUIRED by 4pm on December 9, 2026 to attend this event in-person.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Please join the Ukrainian Studies Program at the Harriman Institute for a lecture by &lt;a href=\"https://harriman.columbia.edu/person/iaroslav-kovalchuk/\"&gt;&lt;strong&gt;Iaroslav Kovalchuk&lt;/strong&gt;&lt;/a&gt;, Visiting Lecturer in History. Moderated by &lt;a href=\"https://harriman.columbia.edu/person/mark-andryczyk/\"&gt;&lt;strong&gt;Mark Andryczyk&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;During World War II, the Soviet Union annexed territories of Poland, Romania, and Czechoslovakia, presenting the move as the &amp;quot;reunification&amp;quot; of Western Ukrainian lands with the rest of the nation. In practice, local residents, and local Communists in particular, were regarded as less advanced than Soviet Ukrainians who had lived through the Stalinist revolution of the 1930s. Moscow responded by sending thousands of Eastern Ukrainian experts and managers west to make the new regions &amp;quot;truly Soviet,&amp;quot; often sidelining the locals themselves. This lecture compares the place of Western Ukrainians in the Communist Party, the Soviet Union&amp;#39;s central institution, in two newly acquired regions: Galicia and Transcarpathia.&lt;/p&gt;",
-      "start_date": "2026-12-10T21:15:00-05:00",
-      "end_date": "2026-12-10T22:45:00-05:00",
-      "category": [
-        "TECH",
-        "HUMANITIES",
-        "EDUCATION"
-      ],
-      "source": "columbia",
-      "source_group": "Columbia",
-      "metadata": {
-        "source_url": "https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-a10b20ef-01a1-0dc0e11b-00005ef4events%40columbia.edu&recurrenceId=",
-        "source_name": "Columbia University",
-        "venue": {
-          "name": "International Affairs Building, 420 W. 118 St., New York, NY 10027\tMarshall D. Shulman Seminar Room, 1219",
-          "type": "venue"
-        },
-        "organizer": {
-          "name": "SIPA - Harriman Institute",
-          "type": "organizer"
-        },
-        "additional_info": {
-          "department": "SIPA - Harriman Institute",
-          "tags": [
-            "Morningside",
-            "Type",
-            "Location",
-            "Audience",
-            "Category",
-            "Lecture",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "Ukraine",
-            "org/SIPA_HarrimanInstitute",
-            "Other"
-          ],
-          "audience": [
-            "Category",
-            "Lecture",
-            "Family-friendly",
-            "Student",
-            "Faculty",
-            "Staff",
-            "Public",
-            "Alumni",
-            "Events open to",
-            "org/UniversityEvents",
-            "Postdocs",
-            "Prospective Students",
-            "Graduate Students",
-            "Trainees",
-            "Ukraine",
-            "org/SIPA_HarrimanInstitute",
-            "Other"
-          ]
-        }
-      }
-    },
-    {
       "id": "evt_cornell_tech_90b648bd",
       "name": "Island Editions AAP: Billie Tsien + Cynthia Davidson",
       "type": "Academic",
@@ -9564,6 +9755,69 @@
         },
         "additional_info": {
           "image_url": "https://tech.cornell.edu/wp-content/uploads/2026/10/261014_IslandEditions_BloombergScreen-copy-1440x827.png",
+          "tags": []
+        }
+      }
+    },
+    {
+      "id": "evt_cornell_tech_a1700267",
+      "name": "Breakthroughs in Cardiovascular Medicine: A Chat with Barry S. Coller, MD",
+      "type": "Academic",
+      "location_id": "loc_cornell_tech_main",
+      "community_id": "com_cornell_tech",
+      "description": "",
+      "start_date": "2026-12-03T14:00:00-05:00",
+      "end_date": "2026-12-03T15:30:00-05:00",
+      "category": [
+        "TECH"
+      ],
+      "source": "cornell_tech",
+      "source_group": "Cornell",
+      "metadata": {
+        "source_url": "https://tech.cornell.edu/events/breakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md/",
+        "source_name": "Cornell Tech Events",
+        "venue": {
+          "name": "Cornell Tech",
+          "address": "2 West Loop Rd, New York, NY 10044",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "Cornell Tech",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "image_url": "https://tech.cornell.edu/wp-content/uploads/2018/06/news-background-2-520x320.jpg",
+          "tags": []
+        }
+      }
+    },
+    {
+      "id": "evt_cornell_tech_9825250d",
+      "name": "Accelerating BioVenture Innovation Final Pitch Event",
+      "type": "Academic",
+      "location_id": "loc_cornell_tech_main",
+      "community_id": "com_cornell_tech",
+      "description": "",
+      "start_date": "2026-12-10T17:30:00-05:00",
+      "end_date": "2026-12-10T20:00:00-05:00",
+      "category": [
+        "TECH"
+      ],
+      "source": "cornell_tech",
+      "source_group": "Cornell",
+      "metadata": {
+        "source_url": "https://tech.cornell.edu/events/accelerating-bioventure-innovation-final-pitch-event/",
+        "source_name": "Cornell Tech Events",
+        "venue": {
+          "name": "Weill Cornell Medicine Uris Auditorium, 1300 York Ave, New York, NY 10065",
+          "type": "venue"
+        },
+        "organizer": {
+          "name": "Cornell Tech",
+          "type": "organizer"
+        },
+        "additional_info": {
+          "image_url": "https://tech.cornell.edu/wp-content/uploads/2018/06/news-background-2-520x320.jpg",
           "tags": []
         }
       }
